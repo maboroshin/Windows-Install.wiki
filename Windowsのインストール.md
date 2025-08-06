@@ -15,6 +15,9 @@
 - - Windowsのインストール前に、最初に、UEFIでAHCIがオンになっていることを確認。DELLのノートPCで初期値がオフのものがあった。
 - - またWindowsのパーティション画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
 
+インストール後にドライブをバックアップ
+- ドライブのバックアップと復元 [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了
+
 ## ドライバー
 - システムやマザーボードのドライバ（自分で検索）
 - - チップセット INF ユーティリティー
@@ -27,6 +30,8 @@
 - [Realtek PCIe Ethernet](https://www.realtek.com/Download/List?cate_id=584)
 - [Realtek High Definition Audio](https://www.realtek.com/Download/List?cate_id=593) 更新しなくていいかもしれない
 
+インストール後にドライブをバックアップ
+
 ## ソフトウェア
 
 - [Screen InStyle](https://www.eizo.co.jp/support/db/products/software/search?k=InStyle) (Eizo モニタのみ)
@@ -37,7 +42,7 @@ Microsoft Storeからインストールすると自動更新してくれる
 - Auto Dark Mode ([Microsoft Store](https://apps.microsoft.com/detail/XP8JK4HZBVF435)) 7-18時でダーク
 - [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher/releases) (Win11で上部タスクバーを実現)
 
-- ドライブのバックアップと復元 [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了
+インストール後にドライブをバックアップ
 
 ## 設定
 
@@ -74,16 +79,27 @@ XPでは ウィ スク デス ドラ マウ だけオンにしてたけど。少
 
 ### ほか
 
-設定 - サウンド - サウンドデバイスを管理 - 入力デバイス 無効
-
-設定 - 通知とアクション - オフ 不要な通知
-
-設定 - 電源とスリープ - 画面 2時間 / スリープ なし (LIVA Z2)
+- 設定 - サウンド - サウンドデバイスを管理 - 入力デバイス 無効
+- 設定 - 通知とアクション - オフ 不要な通知
+- 設定 - 電源とスリープ - 画面 2時間 / スリープ なし (LIVA Z2)
 - 細かく設定
+- 設定 - Bluetooth オフ (未使用の場合)
+- 設定 - その他のマウスオプション - ポインターの速度 右へ1個移動（右に4個空白）
+- スタートメニュー: 初期状態の不要なピン留め消す
+- タスクバー 色々と消す / 不要なトレイアイコンはドラッグして非表示の中へ移動
+- 壁紙
+- マウスポインタ
+<!--自動起動したい - スタートにアプリ登録 (MauSuji)-->
 
-設定 - Bluetooth オフ (未使用の場合)
+### 電源オプション
 
-設定 - その他のマウスオプション - ポインターの速度 右へ1個移動（右に4個空白）
+
+
+### 音声認識
+
+Windows キー + Ctrl + S
+
+設定後後にドライブをバックアップ
 
 ## Windows XP
 
