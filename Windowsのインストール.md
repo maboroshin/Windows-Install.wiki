@@ -4,8 +4,7 @@
 - ドライバーのインストール → 統合や、サイレントインストール
 - アップデートのインストール → 統合（そんなに手間ではないが）
 - ソフトウェアのインストール → ポータブル化（主にポータブルアプリで探す）
-- Edge設定
-- - 拡張機能 → 広告を消す [uBlock Origin](https://ublockorigin.com/jp)、夜にダークモードに [Dark Reader](https://darkreader.org/) （私が翻訳）
+- Windows設定 / Edge設定
 
 ## イメージをUSBブートしインストール
 - [Ventoy](https://www.ventoy.net/en/download.html) でUSBメモリをフォーマットし、好きなISOファイルを入れておく。
@@ -41,6 +40,8 @@ Microsoft Storeからインストールすると自動更新してくれる
 - 音量調整 EarTrumpet ([Microsoft Store](https://apps.microsoft.com/detail/9NBLGGH516XP))
 - Auto Dark Mode ([Microsoft Store](https://apps.microsoft.com/detail/XP8JK4HZBVF435)) 7-18時でダーク
 - [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher/releases) (Win11で上部タスクバーを実現)
+- [QILING Disk Master](https://forest.watch.impress.co.jp/library/software/dayudiskfree/) RAMディスク作成
+- [iTunes](https://www.apple.com/jp/itunes/)
 
 インストール後にドライブをバックアップ
 
@@ -79,27 +80,45 @@ XPでは ウィ スク デス ドラ マウ だけオンにしてたけど。少
 
 ### ほか
 
+- スタート 設定 アプリ スタートアップ OneDrive (Win 10ではトレイアイコン右クリック 設定)
+- 設定 - 電源とスリープ - 画面 2時間 / スリープ なし (LIVA Z2)
+- - 細かく設定
+- 設定 - Bluetooth オフ (未使用の場合)
 - 設定 - サウンド - サウンドデバイスを管理 - 入力デバイス 無効
 - 設定 - 通知とアクション - オフ 不要な通知
-- 設定 - 電源とスリープ - 画面 2時間 / スリープ なし (LIVA Z2)
-- 細かく設定
-- 設定 - Bluetooth オフ (未使用の場合)
 - 設定 - その他のマウスオプション - ポインターの速度 右へ1個移動（右に4個空白）
 - スタートメニュー: 初期状態の不要なピン留め消す
+- - Outlook LinkedIn XBOX ソリティアなど
 - タスクバー 色々と消す / 不要なトレイアイコンはドラッグして非表示の中へ移動
+- - Outlook Store / 検索 アイコンのみ / タスクビューとウィジット オフ
 - 壁紙
 - マウスポインタ
+- デスクトップ Edgeのショートカット削除 / アイコン非表示
 <!--自動起動したい - スタートにアプリ登録 (MauSuji)-->
 
 ### 電源オプション
 
-
+- 電源ボタンの動作を選択する - 現在利用可能ではない設定を変更 - 高速スタートアップ オフ
+- - 一部PC：スリープ オフにし 休止状態 オン（先に、管理者で実行のコマンドラインで powercfg /hibernate on ）
 
 ### 音声認識
 
 Windows キー + Ctrl + S
 
 設定後後にドライブをバックアップ
+
+## Edge 設定
+
+Edge を起動し初期設定
+
+- 設定 「検索エンジン」と検索 - Googleに変更
+- プロファイル Microsoft Rewards オフ
+- 検索と接続されたエクスペリエンス Microsoft Edge のショッピング オフ
+
+- 拡張機能
+- - 広告を消す [uBlock Origin](https://ublockorigin.com/jp)
+- - 夜にダークモードに [Dark Reader](https://darkreader.org/) （私が翻訳）
+
 
 ## Windows XP
 
