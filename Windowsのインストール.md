@@ -22,20 +22,53 @@
 - - チップセット INF ユーティリティー
 しかし以下はよく搭載されている
 - [インテル® ドライバー & サポート・アシスタント](https://www.intel.co.jp/content/www/jp/ja/support/detect.html) (メインPCのみでいい)
+~~~
+Intel-Driver-and-Support-Assistant-Installer.exe /quiet /passive /norestart
+~~~
+
 - [Intel グラフィックスドライバー一覧](https://www.intel.co.jp/content/www/jp/ja/support/articles/000090440/graphics.html)
 - - [Intel 第7世代から第10世代 グラフィックス ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/776137/intel-7th-10th-gen-processor-graphics-windows.html)
 - [Intel Wi-Fi ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/19351/intel-wireless-wi-fi-drivers-for-windows-10-and-windows-11.html)
 - [Intel Bluetooth ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/18649/intel-wireless-bluetooth-drivers-for-windows-10-and-windows-11.html)
 - [Realtek PCIe Ethernet](https://www.realtek.com/Download/List?cate_id=584)
-- [Realtek High Definition Audio](https://www.realtek.com/Download/List?cate_id=593) 更新しなくていいかもしれない
+- ~~[Realtek High Definition Audio](https://www.realtek.com/Download/List?cate_id=593)~~ これは標準ドライバーのままにする
 
+- [Screen InStyle](https://www.eizo.co.jp/support/db/products/software/search?k=InStyle) (Eizo モニタのみ)
+~~~
+for %%f in (Eizo\\SIS*_Setup.exe) do (
+    %%f /silent /norestart
+)
+~~~
 インストール後にドライブをバックアップ
+
+### フォルダー構成
+
+フォルダ構成は以下で想定、ファイル名は例で、バージョン番号は自動補完する。構文を簡単にするためフォルダ名は空白なしに。
+
+~~~
+Driver\
+├─ Install_0_Network.bat
+├─ Install_GPU_intel.bat
+├─ Install_Assistant.bat
+├─ Install_Eizo.bat
+├── System_AnySystemName\
+│   └── Install_Chipset.js
+│   └── Intel-chipset_10.1.00001.0001\
+│       └── SetupChipset.exe
+├── New\
+│   ├─ gfx_win_101.2135.exe
+│   ├─ Intel-Driver-and-Support-Assistant-Installer.exe
+│   ├─ BT-23.150.0-64UWD-Win10-Win11.exe
+│   ├─ WiFi-23.150.0-Driver64-Win10-Win11.exe
+│   └── RealtekGBE\
+│       └── Install_Win11_Win10_10076_06242025.exe
+└── Eizo\
+    └── SIS1117_Setup.exe
+~~~
 
 ## ソフトウェア
 
-- [Screen InStyle](https://www.eizo.co.jp/support/db/products/software/search?k=InStyle) (Eizo モニタのみ)
-
-Microsoft Storeからインストールすると自動更新してくれる
+Microsoft Storeアプリからインストールすると自動更新してくれる
 - 輝度調整 Twinkle Tray ([Microsoft Store](https://apps.microsoft.com/detail/9PLJWWSV01LK)) (対応するモニタのみ)
 - 音量調整 EarTrumpet ([Microsoft Store](https://apps.microsoft.com/detail/9NBLGGH516XP))
 - Auto Dark Mode ([Microsoft Store](https://apps.microsoft.com/detail/XP8JK4HZBVF435)) 7-18時でダーク
