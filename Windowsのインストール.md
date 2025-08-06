@@ -1,15 +1,47 @@
-**Windowsのインストール**では、面倒な作業がたくさんある。**Windows 10**から、デジタル認証でプロダクトキーの入力は不要になり、アップデートも超簡単になった。
+**Windowsのインストール**では、面倒な作業がたくさんある。**Windows 10**から、デジタル認証でプロダクトキーの入力は不要になり、アップデートも超簡単になったが、以下をなるべく簡略化したい。
 
 - インストール工程のクリック作業 → 自動化
 - ドライバーのインストール → 統合や、サイレントインストール
-- アップデートのインストール → 統合
+- アップデートのインストール → 統合（そんなに手間ではないが）
 - ソフトウェアのインストール → ポータブル化（主にポータブルアプリで探す）
 - Edge設定
 - - 拡張機能 → 広告を消す [uBlock Origin](https://ublockorigin.com/jp)、夜にダークモードに [Dark Reader](https://darkreader.org/) （私が翻訳）
 
+## イメージをUSBブートしインストール
+- [Ventoy](https://www.ventoy.net/en/download.html) でUSBメモリをフォーマットし、好きなISOファイルを入れておく。
+- ISO [Windows 11](https://www.microsoft.com/ja-jp/software-download/windows11) / [Windows 10](https://www.microsoft.com/ja-jp/software-download/windows10)
+- [Ventoyの起動方法は「OSをライブで起動」の1と2で説明](https://github.com/maboroshin/translation/wiki/Linux-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%BF%BB%E8%A8%B3#os%E3%82%92%E3%83%A9%E3%82%A4%E3%83%96%E3%81%A7%E8%B5%B7%E5%8B%95)
+- - Ventoy起動後、F4でWindowsを起動、F5でUEFIを起動できる
+- - Windowsのインストール前に、最初に、UEFIでAHCIがオンになっていることを確認。DELLのノートPCで初期値がオフのものがあった。
+- - またWindowsのパーティション画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
+
+## ドライバー
+- システムやマザーボードのドライバ（自分で検索）
+- - チップセット INF ユーティリティー
+しかし以下はよく搭載されている
+- [インテル® ドライバー & サポート・アシスタント](https://www.intel.co.jp/content/www/jp/ja/support/detect.html) (メインPCのみでいい)
+- [Intel グラフィックスドライバー一覧](https://www.intel.co.jp/content/www/jp/ja/support/articles/000090440/graphics.html)
+- - [Intel 第7世代から第10世代 グラフィックス ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/776137/intel-7th-10th-gen-processor-graphics-windows.html)
+- [Intel Wi-Fi ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/19351/intel-wireless-wi-fi-drivers-for-windows-10-and-windows-11.html)
+- [Intel Bluetooth ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/18649/intel-wireless-bluetooth-drivers-for-windows-10-and-windows-11.html)
+- [Realtek PCIe Ethernet](https://www.realtek.com/Download/List?cate_id=584)
+- [Realtek High Definition Audio](https://www.realtek.com/Download/List?cate_id=593) 更新しなくていいかもしれない
+
+## ソフトウェア
+
+- [Screen InStyle](https://www.eizo.co.jp/support/db/products/software/search?k=InStyle) (Eizo モニタのみ)
+
+Microsoft Storeからインストールすると自動更新してくれる
+- 輝度調整 Twinkle Tray ([Microsoft Store](https://apps.microsoft.com/detail/9PLJWWSV01LK)) (対応するモニタのみ)
+- 音量調整 EarTrumpet ([Microsoft Store](https://apps.microsoft.com/detail/9NBLGGH516XP))
+- Auto Dark Mode ([Microsoft Store](https://apps.microsoft.com/detail/XP8JK4HZBVF435)) 7-18時でダーク
+- [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher/releases) (Win11で上部タスクバーを実現)
+
+- ドライブのバックアップと復元 [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了
+
 ## 設定
 
-視覚効果
+### 視覚効果
 
 - スタート 右クリック（設定） - システム - バージョン情報（Win10では不要） - システムの詳細設定 - パフォーマンス 設定 - 視覚効果
 
@@ -23,7 +55,8 @@ Win11/Win10<!--文字列 https://atmarkit.itmedia.co.jp/ait/articles/2404/01/new
 
 半透明の選択ツールはオフにしてもWindows 10では反映しない？
 
-XPでは ウィ スク デス ドラ マウ だけオンにしてたけど。少し内容が変わった
+XPでは ウィ スク デス ドラ マウ だけオンにしてたけど。少し内容が変わった。
+<br>Win10以降は アイ スク タス縮 デス ドラ マウ。
 <br>XP用
 - **ウィ**ンドウとボタンに視覚スタイルを使用
 - **スク**リーンフォントの緑を滑らかにする
@@ -37,9 +70,22 @@ XPでは ウィ スク デス ドラ マウ だけオンにしてたけど。少
 - 視覚効果 の横の 詳細設定
 
 環境変数
--->
+-->1. 
 
-### Windows XP
+### ほか
+
+設定 - サウンド - サウンドデバイスを管理 - 入力デバイス 無効
+
+設定 - 通知とアクション - オフ 不要な通知
+
+設定 - 電源とスリープ - 画面 2時間 / スリープ なし (LIVA Z2)
+- 細かく設定
+
+設定 - Bluetooth オフ (未使用の場合)
+
+設定 - その他のマウスオプション - ポインターの速度 右へ1個移動（右に4個空白）
+
+## Windows XP
 
 **Windows XP**では、プロダクトキーの入力、サービスパックのインストールなど、より面倒だったので以下のアプリで統合していた。
 
