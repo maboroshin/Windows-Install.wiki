@@ -12,10 +12,11 @@
 - [Ventoyの起動方法は「OSをライブで起動」の1と2で説明](https://github.com/maboroshin/translation/wiki/Linux-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%BF%BB%E8%A8%B3#os%E3%82%92%E3%83%A9%E3%82%A4%E3%83%96%E3%81%A7%E8%B5%B7%E5%8B%95)
 - - Ventoy起動後、F4でWindowsを起動、F5でUEFIを起動できる
 - - Windowsのインストール前に、最初に、UEFIでAHCIがオンになっていることを確認。DELLのノートPCで初期値がオフのものがあった。
-- - またWindowsのパーティション画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
+- - またWindowsのパーティション設定の画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
+
+- バックアップと復元アプリ [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了。v8.1は有料化。バージョン7は[日本語化ファイルが修正されたものがある](https://nakapon.hatenablog.com/entry/2021/11/19/120423)。けど、2021年のWin11が出た直後の[v7.3.6391](https://download.macrium.com/reflect/v7/v7.3.6391/reflect_home_setup_x64.exe)が最後なので、Win11用にはv8がいいかと。2年分のバグ修正があるかと。
 
 インストール後にドライブをバックアップ
-- ドライブのバックアップと復元 [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了
 
 ## ドライバー
 - システムやマザーボードのドライバ（自分で検索）
@@ -28,15 +29,21 @@
 - [Intel Bluetooth ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/18649/intel-wireless-bluetooth-drivers-for-windows-10-and-windows-11.html)
 - [Realtek PCIe Ethernet](https://www.realtek.com/Download/List?cate_id=584)
 - ~~[Realtek High Definition Audio](https://www.realtek.com/Download/List?cate_id=593)~~ これは標準ドライバーのままにする
-
-- [Screen InStyle](https://www.eizo.co.jp/support/db/products/software/search?k=InStyle) (Eizo モニタのみ)
+- [Eizo Screen InStyle](https://www.eizo.co.jp/support/db/products/software/search?k=InStyle) (Eizo モニタのみ)
 
 インストール後にドライブをバックアップ
 
 ### フォルダー構成
 
-フォルダ構成は以下で想定、ファイル名は例で、バージョン番号は自動補完する。構文を簡単にするためフォルダ名は空白なしに。
--  ☆: 手動で実行するファイル
+→ (こちらからダウンロード)[https://github.com/maboroshin/Windows-Install]: 各種インストーラーを配置し、バッチファイルを実行すればサイレントインストールを実行します。すべて終わったらWindowsを再起動します。
+
+フォルダ構成は以下で想定。ファイル名は例で、バージョン番号は自動補完される。構文を簡単にするためフォルダ名は空白なしで作成。
+<br>☆: 手動で実行するファイル
+- Install_Chipset.js : 一番最初に実行すべき。古いバージョンでなく不明なデバイスになってる可能性がある。
+- Install_0_Network.bat : 先にネットワークにつなげたい。
+- Install_GPU_intel.bat : 表示に問題がなければ、インストールがひと段落してからでもいい。
+- Install_Assistant.bat : 最新ドライバーの更新を検出する目的。主に使うPCにのみ入っていればいい。
+- Install_Eizo.bat : Eizoのモニターを使っている場合のみ。
 
 ~~~
 Driver\
@@ -44,6 +51,7 @@ Driver\
 ├─ ☆ Install_GPU_intel.bat
 ├─ ☆ Install_Assistant.bat
 ├─ ☆ Install_Eizo.bat
+├─ .ventoyignore
 ├── System_AnySystemName\
 │   └── ☆ Install_Chipset.js
 │   └── Intel-chipset_10.1.00001.0001\
@@ -141,10 +149,14 @@ Edge を起動し初期設定
 - プロファイル Microsoft Rewards オフ
 - 検索と接続されたエクスペリエンス Microsoft Edge のショッピング オフ
 
-- 拡張機能
-- - 広告を消す [uBlock Origin](https://ublockorigin.com/jp)
-- - 夜にダークモードに [Dark Reader](https://darkreader.org/) （私が翻訳）
+拡張機能
+- 広告を消す [uBlock Origin](https://ublockorigin.com/jp)
+- 夜にダークモードに [Dark Reader](https://darkreader.org/) （私が翻訳）
 
+お気に入りによく使うもの
+- [Wayback Machine](https://web.archive.org/)
+- [Perplexity](https://perplexity.ai/)
+- [DeepL](https://www.deepl.com/translator)
 
 ## Windows XP
 
