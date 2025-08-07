@@ -1,0 +1,58 @@
+**RAMディスク**は、メモリをディスクとして使う。
+- 通常のディスクよりも早い。M.2のSSDでは、このメリットは少なそう。SATA（550MB/s）とDDR4の組み合わせのシステムでは、まだ速度にメリットがあるかも。
+- 32ビットのOSでは、4GBまでしかOSが使えなかったので有効つ活用された。
+- またキャッシュをメモリに置きSSDの寿命を延ばす。
+- - SSD: フラッシュメモリのセルは、書き込みや消去を繰り返すと劣化する。
+- - メモリ: 高速かつ、耐久性の問題は無視できる程度にしかない。
+
+## 動作条件
+
+LIVA Z2で動作
+- メモリ: DDR4 1200 MHz動作のメモリ
+
+### SSD: SATA接続の Sumsung EVO 860
+<!--1GiB書き込み-->
+| | Read MB/s | Write MB/s |
+| ---- | ---: | ---: |
+| SEQ 1M Q8 | 562  | 528 |
+| SEQ 1M Q1 | 395 | 457 |
+| RND 4K Q32| 78 | 70 |
+| RND 4K Q1 | 32 | 48 |
+
+### eMMC : LIVA Z2 内蔵ディスク 
+SSDというより、かなり高速なHDDという感じか。
+<!--1GiB書き込み-->
+| | Read MB/s | Write MB/s |
+| ---- | ---: | ---: |
+| SEQ 1M Q8 | 277 | 107 |
+| SEQ 1M Q1 | 246 | 66 |
+| RND 4K Q32| 51 | 30 |
+| RND 4K Q1 | 14 | 37 |
+
+## AIM Toolkit
+
+ImDisk Toolkitの後継でAIMを使っている（Arsenal Image Mounter）。[マルチスレッドに不向きのためかImDiskより速度が落ちる](https://otogeworks.com/blog/creation-ramdisk-using-aim-toolkit/)
+
+## ImDisk Toolkit
+
+必要に応じて容量を変化させることができる。電源を切るときに内容保存なので、不意に電源が落ちるシステムには向かない。
+
+## ほかの候補
+
+### SoftPerfect RAM Disk
+
+v4は不明だが、v3は指定の時間間隔や、電源を切るときに内容保存なので、不意に電源が落ちるシステムには向かない。
+
+| | Read MB/s | Write MB/s |
+| ---- | ---: | ---: |
+| SEQ 1M Q8 | 2078 | 2975 |
+| SEQ 1M Q1 | 2276 | 3007 |
+| RND 4K Q32| 240 | 197 |
+| RND 4K Q1 | 266 | 209 |
+
+バージョン3.4.8（2016年）が無料版の最終バージョン（4GBまでの制限）: [freesoft 100](https://freesoft-100.com/review/softperfectramdisk.html), [filehippo](https://filehippo.jp/download_softperfect-ram-disk/3.4.8/)
+<br>[Windows 11でも動く](https://nomuinu.net/ramdisk-win11/)
+
+有償版のバージョン4は[マルチスレッド](https://tech-win.jp/2024/06/02/ramdisk%E3%81%AE%E5%AE%9F%E7%94%A8%E7%9A%84%E3%81%AA%E5%88%A9%E7%94%A8%E3%81%A8%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9%E6%A4%9C%E8%A8%BC%E9%AB%98%E9%80%9F%E3%81%AA%E3%83%87/)でめっちゃくちゃ高速になる。
+
+
