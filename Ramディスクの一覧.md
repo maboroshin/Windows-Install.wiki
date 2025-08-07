@@ -29,7 +29,23 @@ SSDというより、かなり高速なHDDという感じか。
 | RND 4K Q32| 51 | 30 |
 | RND 4K Q1 | 14 | 37 |
 
+## ImDisk Toolkit
+
+必要に応じてメモリ使用を変化させることができる。
+
+通常設定では、電源を切るときに内容保存なので、不意に電源が落ちるシステムには向かない。
+
+<!--1GiB書き込み-->
+| | Read MB/s | Write MB/s |
+| ---- | ---: | ---: |
+| SEQ 1M Q8 | 1742 | 3464 |
+| SEQ 1M Q1 | 1646 | 2895 |
+| RND 4K Q32| 226 | 180 |
+| RND 4K Q1 | 156 | 141 |
+
 ## AIM Toolkit
+
+必要に応じてメモリ使用を変化させることができる。
 
 ImDisk Toolkitの後継で不具合を減らすためにAIMを使っている（Arsenal Image Mounter）。とのことだが、[マルチスレッドに不向きのためかImDiskより速度が落ちる](https://otogeworks.com/blog/creation-ramdisk-using-aim-toolkit/)とのことで、確かにめちゃ遅くてSSD並みだわ。
 
@@ -43,20 +59,6 @@ ImDisk Toolkitの後継で不具合を減らすためにAIMを使っている（
 | SEQ 1M Q1 | 604 | 474 |
 | RND 4K Q32| 92 | 83 |
 | RND 4K Q1 | 53 | 47 |
-
-## ImDisk Toolkit
-
-必要に応じて容量を変化させることができる。
-
-通常設定では、電源を切るときに内容保存なので、不意に電源が落ちるシステムには向かない。
-
-<!--1GiB書き込み-->
-| | Read MB/s | Write MB/s |
-| ---- | ---: | ---: |
-| SEQ 1M Q8 | 1742 | 3464 |
-| SEQ 1M Q1 | 1646 | 2895 |
-| RND 4K Q32| 226 | 180 |
-| RND 4K Q1 | 156 | 141 |
 
 ## ほかの候補
 
