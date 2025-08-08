@@ -20,7 +20,7 @@
 | RND 4K Q1 | 32 | 48 |
 
 ### eMMC : LIVA Z2 内蔵ディスク 
-SSDというより、かなり高速なHDDという感じか。
+SSDというより、かなり高速なHDDという感じか。このドライブは直付けで交換不可なので、バックアップ以外に使わない方針で。
 <!--1GiB書き込み-->
 | | Read MB/s | Write MB/s |
 | ---- | ---: | ---: |
@@ -50,7 +50,11 @@ QILING Disk Master の日本語の翻訳が酷い。
 
 ## ImDisk Toolkit
 
-実際の使用量に応じて、指定サイズ以下ならメモリ使用量を減少させることができる。/Silent でサイン連とインストールできるみたいだが、実際にどう使う？
+実際の使用量に応じて、指定サイズ以下ならメモリ使用量を減少させることができる。[日本語訳を提出しておいた](https://sourceforge.net/p/aim-toolkit/tickets/3/)（開発停滞なのでどうなるか不明）。C:\Program Files\ImDisk\lang.txt を上書きすれば日本語表示する。メモ帳を右クリックして、管理者として実行して開いて中身をコピペしないと上書きできないかも。 
+
+/Silent でサインレントインストールできるみたいだが、実際にどう使う？
+
+管理者権限での不具合が出るため、AIM Toolkitに移行したらしい。
 
 通常設定では、電源を切るときに内容保存なので、不意に電源が落ちるシステムには向かない。
 
@@ -64,12 +68,12 @@ QILING Disk Master の日本語の翻訳が酷い。
 
 ## AIM Toolkit
 
-実際の使用量に応じて、指定サイズ以下ならメモリ使用量を減少させることができる。
+実際の使用量に応じて、指定サイズ以下ならメモリ使用量を減少させることができる。[日本語訳を提出しておいた](https://sourceforge.net/p/aim-toolkit/tickets/3/)。
 
-ImDisk Toolkitの後継で不具合を減らすためにAIMを使っている（Arsenal Image Mounter）。とのことだが、[マルチスレッドに不向きのためかImDiskより速度が落ちる](https://otogeworks.com/blog/creation-ramdisk-using-aim-toolkit/)とのことで、確かにめちゃ遅くてSSD並みだわ。
+ImDisk Toolkitの後継で不具合を減らすためにAIMに変更されている（Arsenal Image Mounter）。とのことだが、[マルチスレッドに不向きのためかImDiskより速度が落ちる](https://otogeworks.com/blog/creation-ramdisk-using-aim-toolkit/)とのことで、確かにめちゃ遅くてSSD並み。[AWEをオンにするとシーケンシャルは上がり、ランダムが下がる](https://ysa256.blogspot.com/2025/05/imdisk-toolkitami-toolkit.html)のでオンにしないほうがいい（）。
 
 通常設定では、電源を切るときに内容保存なので、不意に電源が落ちるシステムには向かない。
-<br>取り外し可能（リムーバブル）に設定すると、すぐに内容をすぐに同期して保存する？
+<br>まだ試してないけど、取り外し可能（リムーバブル）に設定すると、すぐに内容をすぐに同期して保存する？
 
 <!--1GiB書き込み-->
 | | Read MB/s | Write MB/s |
