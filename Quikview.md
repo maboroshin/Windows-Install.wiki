@@ -1,4 +1,4 @@
-**Quick View** is a variety of computer programs that quickly display files. Historically, it has been described as ***Quikview*** without the “C”.
+**Quick View** is a variety of computer programs that quickly display files. Historically, it has been described as ***Quikview*** without the “C”. This word is prone to spread, so let's trace its origins. The first to omit the “C” appears to be an expansion board for the 1982 Motorola 68000 used for computer typesetting. It then appeared in 1989 as a program for Atari.
 
 ##  Quick View 1.0 on Atari ST (1989)
 
@@ -27,12 +27,29 @@ TimeOut-Central is a series of 3.5-inch disks published by Resource-Central. Thi
 
 ## Quick View on Windows (1993?)
 
-
 * Tim O'Reilly, Troy Mott, Walter Glenn. "[*Windows 98 in a nutshell : a desktop quick reference
 *](https://archive.org/details/windows98innutsh00orei/mode/2up?q=Quikview)", 1999, pp.260-261.
 
-* [Windows 2000 build 1969](https://betawiki.net/wiki/Windows_2000_build_1969)
+* Added quikview.exe (v4.00) on [Windows NT 4.0 build 1130](https://betawiki.net/wiki/Windows_NT_4.0_build_1130) (BetaWiki), Compared to Windows NT 3.51 Server.
+* Deleted quikview.exe on [Windows 2000 (aka NT5.0) build 1969](https://betawiki.net/wiki/Windows_2000_build_1969) (BetaWiki), 1999-06-26, this is Windows 2000 beta 3.
 
+### QuickView Plus for Window by InSo 
+
+Quick View Plus! For Windows 3.1
+
+Quick View was removed from Windows in the pre-release beta version of Windows 2000. QuickView Plus was sold by Inso, and Microsoft also explained it.
+
+> QuickView is not an installable option for Windows 2000 or Windows Me, and the QuickView command is removed from the context menu on upgrades.
+> All single-user QuickView Plus sales and support is now being handled by JASC Corporation. 
+> Inso Corporation continues to handle QuickView Plus for the large corporate customer.
+> * [QuickView Command Is Missing from Context Menu for Files (Q253869)](https://www.betaarchive.com/wiki/index.php?title=Microsoft_KB_Archive/253869)
+
+* [Quick View Plus! For Windows 3.1](https://www.amazon.com/dp/B005FIHAQO) (Amazon)
+* [Quick View Plus! For Windows 3.1](https://archive.org/details/QuickViewPlus3.0.3ForWindowsGerman) (Archive)
+* [Quick View Plus! For Windows 3.1](https://archive.org/details/quick-view-plus-for-windows-3.1) (Archive)
+* [Quick View Plus! 4.0](https://archive.org/details/IC_QuickViewPlus-4) (Archive)
+* [Quick View Plus! 4.5](https://archive.org/details/inso_quickviewplusv45) (Archive)
+* [Quick View Plus! 6](https://archive.org/details/Jasc_Software_QuickView_Plus_v6_-_Win95_Eng) (Archive)
 
 ## QuikView for Windows by QuikTech AB (1994)
 
