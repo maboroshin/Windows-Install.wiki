@@ -66,6 +66,8 @@ QILING Disk Master の日本語の翻訳が酷い。
 | RND 4K Q32| 226 | 180 |
 | RND 4K Q1 | 156 | 141 |
 
+* [ImDisk Toolkit公式Wiki](https://sourceforge.net/p/imdisk-toolkit/doc/Home/)
+
 ## AIM Toolkit
 
 実際の使用量に応じて、指定サイズ以下ならメモリ使用量を減少させることができる。[日本語訳を提出しておいた](https://sourceforge.net/p/aim-toolkit/tickets/3/)。
