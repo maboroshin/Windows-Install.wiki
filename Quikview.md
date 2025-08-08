@@ -33,6 +33,11 @@ TimeOut-Central is a series of 3.5-inch disks published by Resource-Central. Thi
 * Added quikview.exe (v4.00) on [Windows NT 4.0 build 1130](https://betawiki.net/wiki/Windows_NT_4.0_build_1130) (BetaWiki), Compared to Windows NT 3.51 Server.
 * Deleted quikview.exe on [Windows 2000 (aka NT5.0) build 1969](https://betawiki.net/wiki/Windows_2000_build_1969) (BetaWiki), 1999-06-26, this is Windows 2000 beta 3.
 
+It seems that some users have since ported it to later Windows.
+
+* AMIRSYAHRANI. [Great Windows Explorer Tools](https://www.deviantart.com/amirsyahrani/art/Great-Windows-Explorer-Tools-142913425) (Devian Art, 2009) for XP ...Windows 7
+* AMIRZ and roytam1. [Old Microsoft Windows Quickview Win 95-98 ported to Xp And Vista](https://msfn.org/board/topic/121727-old-microsoft-windows-quickview-win-95-98-ported-to-xp-and-vista/) (MSFN, 2008 - 2023) for Windows 10
+
 ### QuickView Plus for Window by InSo 
 
 Quick View Plus! For Windows 3.1
