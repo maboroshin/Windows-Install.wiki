@@ -27,6 +27,8 @@ TimeOut-Central is a series of 3.5-inch disks published by Resource-Central. Thi
 
 ## Quick View on Windows (1993?)
 
+It was included in Windows as a file viewer. In the window title, it was “Quick View” and the file name was without the “C”. `%SystemRoot%\system32\Viewers\Quikview.exe`
+
 * Tim O'Reilly, Troy Mott, Walter Glenn. "[*Windows 98 in a nutshell : a desktop quick reference
 *](https://archive.org/details/windows98innutsh00orei/mode/2up?q=Quikview)", 1999, pp.260-261.
 
