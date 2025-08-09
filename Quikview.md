@@ -8,7 +8,7 @@ The following is a reproduction of the description screen.
 
 | Quick View 1.0 |
 |  :---:  |
-| When viewing a file, the cursor keys<br> can be used to scroll through the<br> file. Alphanumeric keys are unesed.<br><br>F1 - pageb up F3 - top of file<br> F2 - page down F4 - end of file<br><br> Use the ESC key to exit View mode.<br> Usethe Quick Print accessory to<br> generate text-only screen dumps. |
+| When viewing a file, the cursor keys<br> can be used to scroll through the<br> file. Alphanumeric keys are unused.<br><br>F1 - pageb up F3 - top of file<br> F2 - page down F4 - end of file<br><br> Use the ESC key to exit View mode.<br> Usethe Quick Print accessory to<br> generate text-only screen dumps. |
 
 * [Atari ST Quick View](https://www.atarimania.com/utility-atari-st-quick-view_36576.html) (Atarimania)
 * Dennis Wilson. "[ST PD UPDATE](https://archive.org/details/1987-07-08-mil-atari-newsletter/MilAtari%201989/1989%2006%20MilAtari%20Newsletter?q=Quikview)", *MilAtari Limited Edition* (*MilAtari Ltd. Edition*), Vol. VIII, No.71, June 1989, p.7.
