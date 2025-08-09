@@ -25,6 +25,14 @@ TimeOut-Central is a series of 3.5-inch disks published by Resource-Central. Thi
 
 * Peter Stark. "[TimeOut-Central](https://archive.org/details/Apple2000_Vol_6_No_5_October_1991/mode/2up?q=Quikview)", *Apple2000*, Vol.6 No.5, October 1991, pp.23-24.
 
+## QuikView for Windows by QuikTech AB (1994)
+
+This is a data analysis tool. In 1993, Swedish entrepreneurs founded a software company called Quik-Tech and developed ***QuikView***. ***QuikView*** for Windows 1.0 was released in 1994. In 1996, the company name was changed to Qlik-Tech and the software was renamed "QlikView". This was because many software products used the same prefix, making it impossible to register the trademark.
+
+* Hic. [A Historical Odyssey: QlikView 1](https://web.archive.org/web/20250524163534/https://community.qlik.com/t5/Design/A-Historical-Odyssey-QlikView-1/ba-p/1476523) (Qlik community, 2012)
+* Henric Cronström. [*A Historical Odyssey: Quality - Learning - Interaction - Knowledge*](https://web.archive.org/web/20141101031413/http://community.qlik.com/blogs/theqlikviewblog/2012/06/12/quality-learning-interaction-knowledge) (Qlik community, 2012) : [Japanese:日本語](https://web.archive.org/web/20250117111915/https://community.qlik.com/t5/Japan/A-Historical-Odyssey-Quality-Learning-Interaction-Knowledge-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3/td-p/1466071)
+* Drew Johnson et al. "[*International directory of company histories Volume 168*](https://archive.org/details/internationaldir0168unse/page/322/mode/2up?q=Quikview)", 2015, p322-323.
+
 ## Quick View on Windows (1995)
 
 It was included in Windows as a file viewer. ”Quick View" appears in the Explorer right-click menu. In the window title, it was “Quick View” and the file name was without the “C”. `%SystemRoot%\system32\Viewers\Quikview.exe` Title bar of the Japanese version is “クイック ビューア” (Quick Viewer).
@@ -82,14 +90,6 @@ So, normal Quick View was not included in Windows 2000 or Windows Me. And Inso d
 * [Quick View Plus! 4.0](https://archive.org/details/IC_QuickViewPlus-4) (Archive)
 * [Quick View Plus! 4.5](https://archive.org/details/inso_quickviewplusv45) (Archive)
 * [Quick View Plus! 6](https://archive.org/details/Jasc_Software_QuickView_Plus_v6_-_Win95_Eng) (Archive)
-
-## QuikView for Windows by QuikTech AB (1994)
-
-This is a data analysis tool. In 1993, Swedish entrepreneurs founded a software company called Quik-Tech and developed ***QuikView***. ***QuikView*** for Windows 1.0 was released in 1994. In 1996, the company name was changed to Qlik-Tech and the software was renamed "QlikView". This was because many software products used the same prefix, making it impossible to register the trademark.
-
-* Hic. [A Historical Odyssey: QlikView 1](https://web.archive.org/web/20250524163534/https://community.qlik.com/t5/Design/A-Historical-Odyssey-QlikView-1/ba-p/1476523) (Qlik community, 2012)
-* Henric Cronström. [*A Historical Odyssey: Quality - Learning - Interaction - Knowledge*](https://web.archive.org/web/20141101031413/http://community.qlik.com/blogs/theqlikviewblog/2012/06/12/quality-learning-interaction-knowledge) (Qlik community, 2012) : [Japanese:日本語](https://web.archive.org/web/20250117111915/https://community.qlik.com/t5/Japan/A-Historical-Odyssey-Quality-Learning-Interaction-Knowledge-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3/td-p/1466071)
-* Drew Johnson et al. "[*International directory of company histories Volume 168*](https://archive.org/details/internationaldir0168unse/page/322/mode/2up?q=Quikview)", 2015, p322-323.
 
 ## In the book
 
