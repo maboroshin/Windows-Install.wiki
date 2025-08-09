@@ -39,7 +39,7 @@ It was included in Windows as a file viewer. ”Quick View" appears in the Explo
 
 Quick View was introduced in the Windows 95 CD version. (Ref.1) Windows 98 will follow and Windows Me will not be built in. (Q253869)  In the NT series, Quick View is available for Windows NT4.0. (Ref.5) And gone before the release of Windows 2000. (Ref.6)
 
-Quick View was provided by Inso. Inso is known for its past development of Outsite In (Ref. 1). Outsite In was renamed simply Quick View Plus. (Ref.2) Thus, within the “About” of Quick View, it is labeled “Outside In Viewer Technology”. Copyright 1991-1994 is noted.
+Quick View was provided by Inso. Inso is known for its past development of Outside In (Ref. 1). Outside In was renamed simply Quick View Plus. (Ref.2) Thus, within the “About” of Quick View, it is labeled “Outside In Viewer Technology”. Copyright 1991-1994 is noted.
 
 Common files supported by Quick View on Windows 95. Other files that we don't see now are also supported. (Ref.3) It supports about 30 types. Plus supports about 200 types. (Ref.1)
 
