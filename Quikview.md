@@ -1,4 +1,4 @@
-**Quick View** is a variety of computer programs that quickly display files. Historically, it has been described as ***Quikview*** without the “C”. This word is prone to spread, so let's trace its origins. The first to omit the “C” appears to be an expansion board for the 1982 Motorola 68000 used for computer typesetting. However, it may be a misprint as it is only confirmed in books. ***QuikView*** by QuikTech in 1994 and ***quikview***.exe in the 1995 Windows 95 CD version are examples.
+**Quick View** is a variety of computer programs that quickly display files. Historically, it has been described as ***Quikview*** without the “C”. This word is prone to spread, so let's trace its origins. The first to omit the “C” appears to be an expansion board for the 1982 Motorola 68000 used for computer typesetting. However, it may be a misprint as it is only confirmed in books. ***QuikView*** by QuikTech in 1994 and ***quikview***.exe in the 1995 Windows 95 CD version can be multiple verified.
 
 ##  Quick View 1.0 on Atari ST (1989)
 
