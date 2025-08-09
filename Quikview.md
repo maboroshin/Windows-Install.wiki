@@ -64,7 +64,7 @@ for Windows 3.1 to Quick View Plus® for Windows 3.1](https://web.archive.org/we
 *](https://archive.org/details/windows98innutsh00orei/mode/2up?q=Quikview)", 1999, pp.260-261.
 5. Added quikview.exe (v4.00) on [Windows NT 4.0 build 1130](https://betawiki.net/wiki/Windows_NT_4.0_build_1130) (BetaWiki), Compared to Windows NT 3.51 Server.
 6. Deleted quikview.exe on [Windows 2000 (aka NT5.0) build 1969](https://betawiki.net/wiki/Windows_2000_build_1969) (BetaWiki), 1999-06-26, this is Windows 2000 beta 3.
-7. "INSO CORPORATION", [*Hoover's guide to computer companies*](https://archive.org/details/hooversguidetoco0000unse_s1b2/page/302/mode/2up?q=%22Outside+IN%22+Inso+%22quick+view%22), 2nd edition, 1996, p.303.
+7. "[INSO CORPORATION](https://archive.org/details/hooversguidetoco0000unse_s1b2/page/302/mode/2up?q=%22Outside+IN%22+Inso+%22quick+view%22)", *Hoover's guide to computer companies*, 2nd edition, 1996, p.303.
 
 It seems that some users have since ported it to later Windows.
 
