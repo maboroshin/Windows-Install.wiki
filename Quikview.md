@@ -11,7 +11,7 @@ The following is a reproduction of the description screen.
 | When viewing a file, the cursor keys<br> can be used to scroll through the<br> file. Alphanumeric keys are unesed.<br><br>F1 - pageb up F3 - top of file<br> F2 - page down F4 - end of file<br><br> Use the ESC key to exit View mode.<br> Usethe Quick Print accessory to<br> generate text-only screen dumps. |
 
 * [Atari ST Quick View](https://www.atarimania.com/utility-atari-st-quick-view_36576.html) (Atarimania)
-* Dennis Wilson. "[*MilAtari Limited Edition* (MilAtari Ltd. Edition)](https://archive.org/details/1987-07-08-mil-atari-newsletter/MilAtari%201989/1989%2006%20MilAtari%20Newsletter?q=Quikview)", Vol. VIII, No.71, June 1989, p.7.
+* Dennis Wilson. "[ST PD UPDATE](https://archive.org/details/1987-07-08-mil-atari-newsletter/MilAtari%201989/1989%2006%20MilAtari%20Newsletter?q=Quikview)", *MilAtari Limited Edition* (*MilAtari Ltd. Edition*), Vol. VIII, No.71, June 1989, p.7.
 
 ### Dr. Bob's .IMG Quick View on Atari ST (1989)
 
@@ -23,13 +23,17 @@ It is described as “View (mono only) IMG files, very fast.”
 
 TimeOut-Central is a series of 3.5-inch disks published by Resource-Central. This appears to be a product for TimeOut that runs on AppleWorks. One of these apps for TimeOut is ***QuikView***. This opens an AppleWorks word processor file. This is also a text viewer, as the sample includes “The Adventures of Huckleberry Finn”.
 
-* Peter Stark. "[*Apple2000*](https://archive.org/details/Apple2000_Vol_6_No_5_October_1991/mode/2up?q=Quikview)", Vol.6 No.5, October 1991, pp.23-24.
+* Peter Stark. "[TimeOut-Central](https://archive.org/details/Apple2000_Vol_6_No_5_October_1991/mode/2up?q=Quikview)", *Apple2000*, Vol.6 No.5, October 1991, pp.23-24.
 
-## Quick View on Windows (1993?)
+## Quick View on Windows (1995)
 
-It was included in Windows as a file viewer. In the window title, it was “Quick View” and the file name was without the “C”. `%SystemRoot%\system32\Viewers\Quikview.exe` Title bar of the Japanese version is “クイック ビューア” (Quick Viewer).
+It was included in Windows as a file viewer. ”Quick View" appears in the Explorer right-click menu. In the window title, it was “Quick View” and the file name was without the “C”. `%SystemRoot%\system32\Viewers\***Quikview***.exe` Title bar of the Japanese version is “クイック ビューア” (Quick Viewer).
 
-Common files supported by Quick View on Windows 95. Other files that we don't see now are also supported.
+Quick View was introduced in the Windows 95 CD version. (Ref.1) Windows 98 will follow and Windows Me will not be built in. (Q253869)  In the NT series, Quick View is available for Windows NT4.0. (Ref.5) And gone before the release of Windows 2000. (Ref.6)
+
+Quick View was provided by Inso. Inso is known for its past development of Outsite In (Ref. 1). Outsite In was renamed simply Quick View Plus. (Ref.2) Thus, within the “About” of Quick View, it is labeled “Outside In Viewer Technology”. Copyright 1991-1994 is noted.
+
+Common files supported by Quick View on Windows 95. Other files that we don't see now are also supported. (Ref.3)
 
 |  Type |  Extentions |
 |  -----  |  -----  |
@@ -37,40 +41,39 @@ Common files supported by Quick View on Windows 95. Other files that we don't se
 | Image | .bmp .gif .tiff |
 | Program | .exe .dll .inf .ini |
 
-* omimi 『Windows95 テクニカル・ガイド』1996. via [いにしえのクイックビューア](https://fesix.sakura.ne.jp/notepad/entry/36)
-
 When targeting BMP files, the first site's BMPs are readable, but the second site's images are not.
 
 * [Sample BMP files](https://people.math.sc.edu/Burkardt/data/bmp/bmp.html) (University of South Carolina)
 * [Sample BMP Files](https://www.filesampleshub.com/format/image/bmp) (FileSamplesHub)
 
-There is a QuickView window on Windows 98 in this book.
+**References**
 
-* Tim O'Reilly, Troy Mott, Walter Glenn. "[*Windows 98 in a nutshell : a desktop quick reference
+1. Alan Zisman. "[Three Programs and a Freebie Enhance Win95](https://archive.org/details/19981108TheComputerPaperBCOCR/1995-04-12_Computer_Player_BC-OCR/mode/2up?q=%22Outside+IN%22+Inso+%22quick+view%22)", *The Computer Palayer*, Vol.4 No.12, Decenber 1995, pp.44-47.
+2. [Inso Corporation Changes Outside In
+for Windows 3.1 to Quick View Plus® for Windows 3.1](https://web.archive.org/web/19970703002309/http://www.inso.com/frames/press/qvp31.htm) (Inso, September 18, 1995)
+3. omimi 『Windows95 テクニカル・ガイド』1996. via [いにしえのクイックビューア](https://fesix.sakura.ne.jp/notepad/entry/36) (Japanese)
+4. QuickView window on Windows 98 : Tim O'Reilly, Troy Mott, Walter Glenn. "[*Windows 98 in a nutshell : a desktop quick reference
 *](https://archive.org/details/windows98innutsh00orei/mode/2up?q=Quikview)", 1999, pp.260-261.
-
-Quick View is available for Windows NT4.0. And gone before the release of Windows 2000.
-
-* Added quikview.exe (v4.00) on [Windows NT 4.0 build 1130](https://betawiki.net/wiki/Windows_NT_4.0_build_1130) (BetaWiki), Compared to Windows NT 3.51 Server.
-* Deleted quikview.exe on [Windows 2000 (aka NT5.0) build 1969](https://betawiki.net/wiki/Windows_2000_build_1969) (BetaWiki), 1999-06-26, this is Windows 2000 beta 3.
+5. Added quikview.exe (v4.00) on [Windows NT 4.0 build 1130](https://betawiki.net/wiki/Windows_NT_4.0_build_1130) (BetaWiki), Compared to Windows NT 3.51 Server.
+6. Deleted quikview.exe on [Windows 2000 (aka NT5.0) build 1969](https://betawiki.net/wiki/Windows_2000_build_1969) (BetaWiki), 1999-06-26, this is Windows 2000 beta 3.
 
 It seems that some users have since ported it to later Windows.
 
 * AMIRSYAHRANI. [Great Windows Explorer Tools](https://www.deviantart.com/amirsyahrani/art/Great-Windows-Explorer-Tools-142913425) (Devian Art, 2009) for XP ...Windows 7
 * AMIRZ and roytam1. [Old Microsoft Windows Quickview Win 95-98 ported to Xp And Vista](https://msfn.org/board/topic/121727-old-microsoft-windows-quickview-win-95-98-ported-to-xp-and-vista/) (MSFN, 2008 - 2023) for Windows 10, but the file has disappeared.
    * [mirror](https://o.rthost.win/gpc/files1.rt/home.html) Searching for a file name "quikview.7z", here's a mirror. This is also stored on archive.org.
-   * Extracted to `C:\quikview\quikview.exe` , Running `install-x64.reg`, the Quick View worked on Win 10 64bit!
+   * Extracted to `C:\quikview\quikview.exe` , Running `install-x64.reg`, the Quick View worked on Win 10 64bit! (Use at your own risk)
 
-### QuickView Plus for Window by InSo 
+### QuickView Plus for Window by InSo (1995)
 
-Quick View Plus! For Windows 3.1. Like this, the Plus version was sold for a long time. Finally, normal Quick View was removed from Windows in the pre-release beta version of Windows 2000. QuickView Plus was sold by Inso, and Microsoft also explained it.
+Inso renamed Outside In to Quick View Plus to match Windows 95. (Above Ref.2) Finally, normal Quick View was removed from Windows in the pre-release beta version of Windows 2000. QuickView Plus was sold by Inso, and Microsoft also explained it.
 
 > QuickView is not an installable option for Windows 2000 or Windows Me, and the QuickView command is removed from the context menu on upgrades.
 > All single-user QuickView Plus sales and support is now being handled by JASC Corporation. 
 > Inso Corporation continues to handle QuickView Plus for the large corporate customer.
 > * [QuickView Command Is Missing from Context Menu for Files (Q253869)](https://www.betaarchive.com/wiki/index.php?title=Microsoft_KB_Archive/253869)
 
-So, normal Quick View was not included in Windows 2000 or Windows Me. And InSo developed the product and JASC was involved in its marketing. 
+So, normal Quick View was not included in Windows 2000 or Windows Me. And Inso developed the product and JASC was involved in its marketing. 
 
 * [Quick View Plus! For Windows 3.1](https://www.amazon.com/dp/B005FIHAQO) (Amazon)
 * [Quick View Plus! For Windows 3.1](https://archive.org/details/QuickViewPlus3.0.3ForWindowsGerman) (Archive)
@@ -81,7 +84,7 @@ So, normal Quick View was not included in Windows 2000 or Windows Me. And InSo d
 
 ## QuikView for Windows by QuikTech AB (1994)
 
-This is a data analysis tool. In 1993, Swedish entrepreneurs founded a software company called Quik-Tech and developed ***QuikView***. QuikView for Windows 1.0 was released in 1994. In 1996, the company name was changed to Qlik-Tech and the software was renamed "QlikView". This was because many software products used the same prefix, making it impossible to register the trademark.
+This is a data analysis tool. In 1993, Swedish entrepreneurs founded a software company called Quik-Tech and developed ***QuikView***. ***QuikView*** for Windows 1.0 was released in 1994. In 1996, the company name was changed to Qlik-Tech and the software was renamed "QlikView". This was because many software products used the same prefix, making it impossible to register the trademark.
 
 * Hic. [A Historical Odyssey: QlikView 1](https://web.archive.org/web/20250524163534/https://community.qlik.com/t5/Design/A-Historical-Odyssey-QlikView-1/ba-p/1476523) (Qlik community, 2012)
 * Henric Cronström. [*A Historical Odyssey: Quality - Learning - Interaction - Knowledge*](https://web.archive.org/web/20141101031413/http://community.qlik.com/blogs/theqlikviewblog/2012/06/12/quality-learning-interaction-knowledge) (Qlik community, 2012) : [Japanese:日本語](https://web.archive.org/web/20250117111915/https://community.qlik.com/t5/Japan/A-Historical-Odyssey-Quality-Learning-Interaction-Knowledge-%E6%97%A5%E6%9C%AC%E8%AA%9E%E8%A8%B3/td-p/1466071)
@@ -94,8 +97,7 @@ This is a data analysis tool. In 1993, Swedish entrepreneurs founded a software 
 Even with a very simple search, the oldest reference I could find was in a book from 1657. Probably much older. It would not be a particularly recent word.
 
 > We will now crosse the Greek Seas to Europe, and take a **quick view** of most of those Cities, which are of the first magnitude
-
-* James Howell. "[Londinopolis](https://www.google.co.jp/books/edition/Londinopolis_an_Historicall_Discourse_Or/WeOcN_kDNloC?gbpv=1&printsec=frontcover&bsq=%22Quick%20View%22)", 1657, p385. [Text data](https://quod.lib.umich.edu/e/eebo/A44732.0001.001/1:16?rgn=div1;view=fulltext#W7-7-article)
+> James Howell. "[Londinopolis](https://www.google.co.jp/books/edition/Londinopolis_an_Historicall_Discourse_Or/WeOcN_kDNloC?gbpv=1&printsec=frontcover&bsq=%22Quick%20View%22)", 1657, p385. [Text data](https://quod.lib.umich.edu/e/eebo/A44732.0001.001/1:16?rgn=div1;view=fulltext#W7-7-article)
 
 Simply connected QuickView was also used in the 19th century.
 
