@@ -31,7 +31,11 @@ SSDというより、かなり高速なHDDという感じか。このドライ�
 
 ## QILING Disk Master
 
-バージョン7.2から対応した日本語はやや崩壊している（10か所くらい改善案を送信した:2025年8月）。[更新履歴](https://www.idiskhome.com/main/history.shtml)を見ると、バージョン8からコマンドラインでの作成に対応しているが、方法は不明。（[パーティション操作しか載ってない](https://www.qilingtech.com/article/cmd.shtml)。Win + R で CMD を起動。`cd C:\Program Files\QILING\Disk Master` でインストールフォルダに移動。ここに DiskMasterX は存在しているが）
+バグもなく使いやすいので、これでいいと思う。バージョン7.2から日本語翻訳されているが、日本語がやや崩壊している（10か所くらい改善案を送信した:2025年8月）。
+
+[更新履歴](https://www.idiskhome.com/main/history.shtml)を見ると、バージョン8からコマンドラインでの作成に対応しているが、方法は不明。（[パーティション操作しか載ってない](https://www.qilingtech.com/article/cmd.shtml)。Win + R で CMD を起動。`cd C:\Program Files\QILING\Disk Master` でインストールフォルダに移動。ここに DiskMasterX は存在しているが）
+
+* [QILING Disk Master](https://forest.watch.impress.co.jp/library/software/dayudiskfree/)
 
 <!--
 QILING Disk Master の日本語の翻訳が酷い。
