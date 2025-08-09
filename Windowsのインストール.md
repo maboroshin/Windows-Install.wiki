@@ -74,7 +74,7 @@ Microsoft Storeアプリからインストールすると自動更新してく�
 - 音量調整 EarTrumpet ([Microsoft Store](https://apps.microsoft.com/detail/9NBLGGH516XP))
 - Auto Dark Mode ([Microsoft Store](https://apps.microsoft.com/detail/XP8JK4HZBVF435)) 7-18時でダーク
 - [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher/releases) (Win11で上部タスクバーを実現)
-- [QILING Disk Master](https://forest.watch.impress.co.jp/library/software/dayudiskfree/) RAMディスク作成
+- [RAMディスク作成](https://github.com/maboroshin/Windows-Install/wiki/Ram%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%81%AE%E4%B8%80%E8%A6%A7)
 - [iTunes](https://www.apple.com/jp/itunes/)
 
 インストール後にドライブをバックアップ
@@ -96,7 +96,7 @@ Win11/Win10<!--文字列 https://atmarkit.itmedia.co.jp/ait/articles/2404/01/new
 半透明の選択ツールはオフにしてもWindows 10では反映しない？
 
 XPでは ウィ スク デス ドラ マウ だけオンにしてたけど。少し内容が変わった。
-<br>Win10以降は アイ スク タス縮 デス ドラ マウ。
+<br>Win10/Win11 は アイ スク タス縮 デス ドラ マウ。
 <br>XP用
 - **ウィ**ンドウとボタンに視覚スタイルを使用
 - **スク**リーンフォントの緑を滑らかにする
@@ -121,8 +121,9 @@ XPでは ウィ スク デス ドラ マウ だけオンにしてたけど。少
 - 設定 - サウンド - サウンドデバイスを管理 - 入力デバイス 無効
 - 設定 - 通知とアクション - オフ 不要な通知
 - 設定 - その他のマウスオプション - ポインターの速度 右へ1個移動（右に4個空白）
-- スタートメニュー: 初期状態の不要なピン留め消す
-- - Outlook LinkedIn XBOX ソリティアなど
+- スタートメニュー
+- - 初期状態の不要なピン留め外す : Outlook LinkedIn XBOX ソリティアなど
+- - ピン留め追加 : メモ帳 ペイントなど
 - タスクバー 色々と消す / 不要なトレイアイコンはドラッグして非表示の中へ移動
 - - Outlook Store / 検索 アイコンのみ / タスクビューとウィジット オフ
 - 壁紙
