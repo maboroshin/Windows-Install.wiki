@@ -48,7 +48,7 @@ When targeting BMP files, the first site's BMPs are readable, but the second sit
 
 **References**
 
-1. Alan Zisman. "[Three Programs and a Freebie Enhance Win95](https://archive.org/details/19981108TheComputerPaperBCOCR/1995-04-12_Computer_Player_BC-OCR/mode/2up?q=%22Outside+IN%22+Inso+%22quick+view%22)", *The Computer Palayer*, Vol.4 No.12, Decenber 1995, pp.44-47.
+1. Alan Zisman. "[Three Programs and a Freebie Enhance Win95](https://archive.org/details/19981108TheComputerPaperBCOCR/1995-04-12_Computer_Player_BC-OCR/mode/2up?q=%22Outside+IN%22+Inso+%22quick+view%22)", *The Computer Palayer*, Vol.4 No.12, Decenber 1995, pp.44-47.<br> Brian Livingston, Davis Straub. [*Windows 95 secrets*](https://archive.org/details/windows95secrets00livi/page/26/mode/2up?q=%22Outside+IN%22+Inso+%22quick+view%22), 1997, p.26.
 2. [Inso Corporation Changes Outside In
 for Windows 3.1 to Quick View Plus® for Windows 3.1](https://web.archive.org/web/19970703002309/http://www.inso.com/frames/press/qvp31.htm) (Inso, September 18, 1995)
 3. omimi 『Windows95 テクニカル・ガイド』1996. via [いにしえのクイックビューア](https://fesix.sakura.ne.jp/notepad/entry/36) (Japanese)
@@ -56,6 +56,7 @@ for Windows 3.1 to Quick View Plus® for Windows 3.1](https://web.archive.org/we
 *](https://archive.org/details/windows98innutsh00orei/mode/2up?q=Quikview)", 1999, pp.260-261.
 5. Added quikview.exe (v4.00) on [Windows NT 4.0 build 1130](https://betawiki.net/wiki/Windows_NT_4.0_build_1130) (BetaWiki), Compared to Windows NT 3.51 Server.
 6. Deleted quikview.exe on [Windows 2000 (aka NT5.0) build 1969](https://betawiki.net/wiki/Windows_2000_build_1969) (BetaWiki), 1999-06-26, this is Windows 2000 beta 3.
+7. "INSO CORPORATION", [*Hoover's guide to computer companies*](https://archive.org/details/hooversguidetoco0000unse_s1b2/page/302/mode/2up?q=%22Outside+IN%22+Inso+%22quick+view%22), 2nd edition, 1996, p.303.
 
 It seems that some users have since ported it to later Windows.
 
