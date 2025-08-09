@@ -2,7 +2,7 @@
 
 ##  Quick View 1.0 on Atari ST (1989)
 
-The 1989 journal of The Milwaukee Area Atari Users Group introduced a text display program called ***Quikview***. However, it may be a misprint as it is only confirmed in books. According to Atarimania, The **Quick View** for Atari released in 1989 was a text viewer. It is probably the same one.
+The 1989 journal of The Milwaukee Area Atari Users Group introduced a text display program called ***Quikview***. Since the other programs are also C-less, the original naming may also be C-less. According to Atarimania, The **Quick View** for Atari released in 1989 was a text viewer. It is probably the same one.
 
 The following is a reproduction of the description screen.
 
