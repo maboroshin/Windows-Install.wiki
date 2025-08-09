@@ -1,8 +1,8 @@
-**Quick View** is a variety of computer programs that quickly display files. Historically, it has been described as ***Quikview*** without the “C”. This word is prone to spread, so let's trace its origins. The first to omit the “C” appears to be an expansion board for the 1982 Motorola 68000 used for computer typesetting. It then appeared in 1989 as a program for Atari.
+**Quick View** is a variety of computer programs that quickly display files. Historically, it has been described as ***Quikview*** without the “C”. This word is prone to spread, so let's trace its origins. The first to omit the “C” appears to be an expansion board for the 1982 Motorola 68000 used for computer typesetting. However, it may be a misprint as it is only confirmed in books. ***QuikView*** by QuikTech in 1994 and ***quikview***.exe in the 1995 Windows 95 CD version are examples.
 
 ##  Quick View 1.0 on Atari ST (1989)
 
-The 1989 journal of The Milwaukee Area Atari Users Group introduced a text display program called ***Quikview***. According to Atarimania, The **Quick View** for Atari released in 1989 was a text viewer. It is probably the same one.
+The 1989 journal of The Milwaukee Area Atari Users Group introduced a text display program called ***Quikview***. However, it may be a misprint as it is only confirmed in books. According to Atarimania, The **Quick View** for Atari released in 1989 was a text viewer. It is probably the same one.
 
 The following is a reproduction of the description screen.
 
@@ -21,7 +21,7 @@ It is described as “View (mono only) IMG files, very fast.”
 
 ## QuikView on Apple2000 (1991)
 
-TimeOut-Central is a series of 3.5-inch disks published by Resource-Central. This appears to be a product for TimeOut that runs on AppleWorks. One of these apps for TimeOut is ***QuikView***. This opens an AppleWorks word processor file. This is also a text viewer, as the sample includes “The Adventures of Huckleberry Finn”.
+TimeOut-Central is a series of 3.5-inch disks published by Resource-Central. This appears to be a product for TimeOut that runs on AppleWorks. One of these apps for TimeOut is ***QuikView***. However, it may be a misprint as it is only confirmed in books. This opens an AppleWorks word processor file. This is also a text viewer, as the sample includes “The Adventures of Huckleberry Finn”.
 
 * Peter Stark. "[TimeOut-Central](https://archive.org/details/Apple2000_Vol_6_No_5_October_1991/mode/2up?q=Quikview)", *Apple2000*, Vol.6 No.5, October 1991, pp.23-24.
 
@@ -104,7 +104,7 @@ Simply connected QuickView was also used in the 19th century.
 
 ### QuikView (1982)
 
-***Quikview*** without the letter “C” appears in a 1985 book by John W. Seybold, the father of computer typesetting. It appears to be an expansion board for Motorola 68000 manufactured by Bedford Computer.
+***Quikview*** without the letter “C” appears in a 1985 book by John W. Seybold, the father of computer typesetting. It appears to be an expansion board for Motorola 68000 manufactured by Bedford Computer. However, it may be a misprint as it is only confirmed in books.
 
 > Bedford Computer
 > ***Quikview upgrade*** (of Motorola 68000 power painter board-1982).
