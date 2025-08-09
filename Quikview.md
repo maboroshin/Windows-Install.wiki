@@ -27,13 +27,13 @@ TimeOut-Central is a series of 3.5-inch disks published by Resource-Central. Thi
 
 ## Quick View on Windows (1995)
 
-It was included in Windows as a file viewer. ”Quick View" appears in the Explorer right-click menu. In the window title, it was “Quick View” and the file name was without the “C”. `%SystemRoot%\system32\Viewers\***Quikview***.exe` Title bar of the Japanese version is “クイック ビューア” (Quick Viewer).
+It was included in Windows as a file viewer. ”Quick View" appears in the Explorer right-click menu. In the window title, it was “Quick View” and the file name was without the “C”. `%SystemRoot%\system32\Viewers\Quikview.exe` Title bar of the Japanese version is “クイック ビューア” (Quick Viewer).
 
 Quick View was introduced in the Windows 95 CD version. (Ref.1) Windows 98 will follow and Windows Me will not be built in. (Q253869)  In the NT series, Quick View is available for Windows NT4.0. (Ref.5) And gone before the release of Windows 2000. (Ref.6)
 
 Quick View was provided by Inso. Inso is known for its past development of Outsite In (Ref. 1). Outsite In was renamed simply Quick View Plus. (Ref.2) Thus, within the “About” of Quick View, it is labeled “Outside In Viewer Technology”. Copyright 1991-1994 is noted.
 
-Common files supported by Quick View on Windows 95. Other files that we don't see now are also supported. (Ref.3)
+Common files supported by Quick View on Windows 95. Other files that we don't see now are also supported. (Ref.3) It supports about 30 types. Plus supports about 200 types. (Ref.1)
 
 |  Type |  Extentions |
 |  -----  |  -----  |
