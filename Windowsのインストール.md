@@ -10,9 +10,12 @@
 - [Ventoy](https://www.ventoy.net/en/download.html) でUSBメモリをフォーマットし、好きなISOファイルを入れておく。
 - ISO [Windows 11](https://www.microsoft.com/ja-jp/software-download/windows11) / [Windows 10](https://www.microsoft.com/ja-jp/software-download/windows10)
 - [Ventoyの起動方法は「OSをライブで起動」の1と2で説明](https://github.com/maboroshin/translation/wiki/Linux-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%BF%BB%E8%A8%B3#os%E3%82%92%E3%83%A9%E3%82%A4%E3%83%96%E3%81%A7%E8%B5%B7%E5%8B%95)
-- - Ventoy起動後、F4でWindowsを起動、F5でUEFIを起動できる
-- - Windowsのインストール前に、最初に、UEFIでAHCIがオンになっていることを確認。DELLのノートPCで初期値がオフのものがあった。
-- - またWindowsのパーティション設定の画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
+  - Ventoy起動後、F4でWindowsを起動、F5の電源でUEFIを起動できる
+  - また未対応のPCにWin 11をインストールする設定もある: F5 Temporary Control Settings (制御用の設定)
+  - Bypass CPU/TPM/SecureBoot check when install Windows 11 (Windows 11インストール時にCPU/TPM/セキュアブートの検査を省略)
+  - Bypass online account requirement when install Windows 11 (Windows 11インストールに必要なオンラインアカウント要求を省略)
+- Windowsのインストール前に、最初に、UEFIでAHCIがオンになっていることを確認。DELLのノートPCで初期値がオフのものがあった。
+- またWindowsのパーティション設定の画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
 
 - バックアップと復元アプリ [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了。v8.1は有料化。バージョン7は[日本語化ファイルが修正されたものがある](https://nakapon.hatenablog.com/entry/2021/11/19/120423)。けど、2021年のWin11が出た直後の[v7.3.6391](https://download.macrium.com/reflect/v7/v7.3.6391/reflect_home_setup_x64.exe)が最後なので、Win11用にはv8がいいかと。2年分のバグ修正があるかと。
 
@@ -24,7 +27,7 @@
 しかし以下はよく搭載されている
 - [インテル® ドライバー & サポート・アシスタント](https://www.intel.co.jp/content/www/jp/ja/support/detect.html) (メインPCのみでいい)
 - [Intel グラフィックスドライバー一覧](https://www.intel.co.jp/content/www/jp/ja/support/articles/000090440/graphics.html)
-- - [Intel 第7世代から第10世代 グラフィックス ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/776137/intel-7th-10th-gen-processor-graphics-windows.html)
+  - [Intel 第7世代から第10世代 グラフィックス ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/776137/intel-7th-10th-gen-processor-graphics-windows.html)
 - [Intel Wi-Fi ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/19351/intel-wireless-wi-fi-drivers-for-windows-10-and-windows-11.html)
 - [Intel Bluetooth ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/18649/intel-wireless-bluetooth-drivers-for-windows-10-and-windows-11.html)
 - [Realtek PCIe Ethernet](https://www.realtek.com/Download/List?cate_id=584)
@@ -124,11 +127,11 @@ XPでは ウィ スク デス ドラ マウ だけオンにしてたけど。少
 - 設定 - 通知とアクション - オフ 不要な通知
 - 設定 - その他のマウスオプション - ポインターの速度 右へ1個移動（右に4個空白）
 - スタートメニュー
-- - 初期状態の不要なピン留め外す : Outlook LinkedIn XBOX ソリティアなど
-- - ピン留め追加 : メモ帳 ペイントなど
-- - スタートアップに登録するには Win + R で shell:startup のフォルダにショートカット登録
+  - 初期状態の不要なピン留め外す : Outlook LinkedIn XBOX ソリティアなど
+  - ピン留め追加 : メモ帳 ペイントなど
+  - スタートアップに登録するには Win + R で shell:startup のフォルダにショートカット登録
 - タスクバー 色々と消す / 不要なトレイアイコンはドラッグして非表示の中へ移動
-- - Outlook Store / 検索 アイコンのみ / タスクビューとウィジット オフ
+  - Outlook Store / 検索 アイコンのみ / タスクビューとウィジット オフ
 - 壁紙
 - マウスポインタ
 - デスクトップ Edgeのショートカット削除 / アイコン非表示
@@ -137,7 +140,7 @@ XPでは ウィ スク デス ドラ マウ だけオンにしてたけど。少
 ### 電源オプション
 
 - 電源ボタンの動作を選択する - 現在利用可能ではない設定を変更 - 高速スタートアップ オフ
-- - 一部PC：スリープ オフにし 休止状態 オン（先に、管理者で実行のコマンドラインで powercfg /hibernate on ）
+  - 一部PC：スリープ オフにし 休止状態 オン（先に、管理者で実行のコマンドラインで powercfg /hibernate on ）
 
 ### 音声認識
 
