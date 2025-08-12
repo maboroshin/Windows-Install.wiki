@@ -143,20 +143,30 @@ ImDisk Toolkitの後継で不具合を減らすためにAIMに変更されてい
 * BUFFALO RAMDISK: [2013年が最終](https://www.buffalo.jp/support/download/detail/?dl_contents_id=61618)
 
 Windows 10以前
-* VSuite Ramdisk: 2010年が最終。過去に既にWin XPが起動できないなどの大きい不具合のため使わなほうがよさげ（freesoft-100参照）。現在は有償の[PRIMO](https://www.romexsoftware.com/en-us/primo-ramdisk/changelog.html)が、2011年にVSuiteから改名されたもの。
+* VSuite Ramdisk: 2010年が最終。過去に既にWin XPが起動できないなどの大きい不具合のため使わなほうがよさげ（freesoft-100参照）。2011年にVSuiteから改名され、現在は有償の[PRIMO](https://www.romexsoftware.com/en-us/primo-ramdisk/changelog.html)。
 * Gavotte Ramdisk: 2008年が最終で、32bit用なので、64bitには簡単にインストールできない？機能も単純で、保存機能は備えてない。
 
 ### SoftPerfect RAM Disk
 
 無料のv3は4GBまでの制限。2016年版なので、ブルースクリーンの不具合が出る人もいるみたい。v4は不明だが、無料のv3は指定の時間間隔や、電源を切るときに内容を保存なので、不意に電源が落ちるシステムには向かない。
 
-<!--128MiB書き込み?-->
+v3.4.8 NTFS
+<!--1GiB書き込み-->
 | | Read MB/s | Write MB/s |
 | ---- | ---: | ---: |
-| SEQ 1M Q8 | 2078 | 2975 |
-| SEQ 1M Q1 | 2276 | 3007 |
-| RND 4K Q32| 240 | 197 |
-| RND 4K Q1 | 266 | 209 |
+| SEQ 1M Q8 | 3677| 5199|
+| SEQ 1M Q1 | 4946| 4908|
+| RND 4K Q32| 362 | 346 |
+| RND 4K Q1 | 471 | 373 |
+
+v4.4.3 NTFS
+<!--1GiB書き込み-->
+| | Read MB/s | Write MB/s |
+| ---- | ---: | ---: |
+| SEQ 1M Q8 | 2043| 3156|
+| SEQ 1M Q1 | 1963| 3179|
+| RND 4K Q32| 270 | 230 |
+| RND 4K Q1 | 253 | 261 |
 
 * バージョン3.4.8（2016年）が無料版の最終バージョン: [freesoft 100](https://freesoft-100.com/review/softperfectramdisk.html) (アーカイブ)[https://web.archive.org/web/20250623090845/https://freesoft-100.com/download/softperfectramdisk/], [filehippo](https://filehippo.jp/download_softperfect-ram-disk/3.4.8/) :[Windows 11でも動く](https://nomuinu.net/ramdisk-win11/)
 
