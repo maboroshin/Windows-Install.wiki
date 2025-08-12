@@ -66,12 +66,14 @@ for Windows 3.1 to Quick View Plus® for Windows 3.1](https://web.archive.org/we
 6. Deleted quikview.exe on [Windows 2000 (aka NT5.0) build 1969](https://betawiki.net/wiki/Windows_2000_build_1969) (BetaWiki), 1999-06-26, this is Windows 2000 beta 3.
 7. "[INSO CORPORATION](https://archive.org/details/hooversguidetoco0000unse_s1b2/page/302/mode/2up?q=%22Outside+IN%22+Inso+%22quick+view%22)", *Hoover's guide to computer companies*, 2nd edition, 1996, p.303.
 
+### Transplant
+
 It seems that some users have since ported it to later Windows.
 
 * AMIRSYAHRANI. [Great Windows Explorer Tools](https://www.deviantart.com/amirsyahrani/art/Great-Windows-Explorer-Tools-142913425) (Devian Art, 2009) for XP ...Windows 7
 * AMIRZ and roytam1. [Old Microsoft Windows Quickview Win 95-98 ported to Xp And Vista](https://msfn.org/board/topic/121727-old-microsoft-windows-quickview-win-95-98-ported-to-xp-and-vista/) (MSFN, 2008 - 2023) for Windows 10, but the file has disappeared.
    * [mirror](https://o.rthost.win/gpc/files1.rt/home.html) Searching for a file name "quikview.7z", here's a mirror. This is also stored on archive.org.
-   * Extracted to `C:\quikview\quikview.exe` , Running `install-x64.reg`, the Quick View worked on Win 10 64bit! (Use at your own risk)
+   * Extracted to `C:\quikview\quikview.exe` , Running `install-x64.reg`, the Quick View worked on Win 10/Win 11 64bit! (Use at your own risk. I recommend using [Sandboxie-Plus](https://sandboxie-plus.com/downloads/). Or use a completely test environment.)
 
 ### QuickView Plus for Window by InSo (1995)
 
