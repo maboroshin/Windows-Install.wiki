@@ -2,9 +2,12 @@
 
 * [Windowsのインストール](Windowsのインストール)
 * [Ramディスクの一覧](Ramディスクの一覧)
-* [Quikview](Quikview) の調査
+* [最適化](最適化)
 
-5ch検索
+* [アプリ探索](アプリ探索)
+* [Quikview](Quikview) の調査 : おまけ
+
+5ch検索 (日本最大の掲示板)
 * [すべての板](https://kakolog.jp/search.cgi?bbs=&q=IMDISK&gq=1#gsc.tab=0&gsc.q=IMDISK&gsc.page=1)
 * [Windows板](https://kakolog.jp/search.cgi?bbs=win&q=IMDISK&gq=1#gsc.tab=0&gsc.q=IMDISK+inurl:win&gsc.page=1)
 * [ソフトウェア板](https://kakolog.jp/search.cgi?bbs=software&q=IMDISK&gq=1)
