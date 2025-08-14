@@ -1,0 +1,1 @@
+[[日本語化]](../../../translation/wiki) / **Windows-Install** / [玄覚.in tool](https://genkaku.in/tool/)
