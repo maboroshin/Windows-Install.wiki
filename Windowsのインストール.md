@@ -78,11 +78,13 @@ Microsoft Storeアプリからインストールすると自動更新してく�
 - 音量調整 EarTrumpet ([Microsoft Store](https://apps.microsoft.com/detail/9NBLGGH516XP))
 - Auto Dark Mode ([Microsoft Store](https://apps.microsoft.com/detail/XP8JK4HZBVF435)) 7-18時でダーク
 - [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher/releases) (Win11で上部タスクバーを実現)
-- [RAMディスク作成](https://github.com/maboroshin/Windows-Install/wiki/Ram%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%81%AE%E4%B8%80%E8%A6%A7)
-- [iTunes](https://www.apple.com/jp/itunes/) ([Microsoft Store](https://apps.microsoft.com/detail/9PB2MZ1ZMB1S)) 7-Zipなどで分解し、それぞれをサイレントインストール
+- [iTunes](https://www.apple.com/jp/itunes/) ([Microsoft Store](https://apps.microsoft.com/detail/9PB2MZ1ZMB1S)) または7-Zipなどで分解し、それぞれをサイレントインストール
+
+非 Microsoft Store
+- [RAMディスク作成](https://github.com/maboroshin/Windows-Install/wiki/Ram%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%81%AE%E4%B8%80%E8%A6%A7) Imdiskの派生版か、QILING
 
 ### Wingetでインストール
-ターミナル Powershell (管理者) で以下をコピペし実行
+ターミナル Powershell (管理者) で以下をコピペし実行（IDぽい文字列のが、Storeからのダウンロード）
 
 Twinkle Tray
 ```
@@ -104,6 +106,8 @@ winget install ExplorerPatcher
 - ポータブルアプリ版を使ったり、[PortableApps.com](https://portableapps.com/ja)（私が翻訳をだいぶ改善） を使い別のドライブに置いておけばインストールする必要がない。
 
 ## 設定
+
+[最適化](最適化) : こちらのページで調査中  
 
 ### 視覚効果
 
@@ -179,10 +183,11 @@ Edge を起動し初期設定
 - 広告を消す [uBlock Origin](https://ublockorigin.com/jp)
 - 夜にダークモードに [Dark Reader](https://darkreader.org/) （私が翻訳）
 
-お気に入りによく使うもの
+お気に入りに、よく使うもの登録（FireFoxなどドラッグ＆ドロップでも可能）
 - [Wayback Machine](https://web.archive.org/)
 - [Perplexity](https://perplexity.ai/)
 - [DeepL](https://www.deepl.com/translator)
+- [AlternativeTo](https://alternativeto.net/)
 
 ## Windows XP
 
@@ -191,7 +196,7 @@ Edge を起動し初期設定
 - [hfslip まとめ](https://w.atwiki.jp/hfslip/)
 - [nLite](https://www.nliteos.com/nlite.html)
 
-Windows XP は2014年4月にサポート終了し、Windows 8.1を使ってたと思うけど、すぐ2015年7月の Windows 10 のリリースで無償アップグレードが開始された。それからWindows 10だった。ちょっと色々忘れている。
+Windows XP は2014年4月にサポート終了し、Windows 8.1を使ってたと思うけど、すぐ2015年7月の Windows 10 のリリースで無償アップグレードが開始された。それからWindows 10だった。ちょっと色々忘れている。今度は Windows 11 が長くなるのか？
 
 | OS | 発売日 | 延長サポート終了日 |
 | ---- | ---- | ---- |
@@ -202,4 +207,4 @@ Windows XP は2014年4月にサポート終了し、Windows 8.1を使ってた�
 | Windows 10 | 2015年7月29日 | 2025年10月14日 |
 | Windows 11 | 2021年10月5日 | |
 
-※ Windows 10 上のEdgeは、少なくとも2028年10月まで
+※ Windows 10 上のEdgeは、少なくとも2028年10月までサポート
