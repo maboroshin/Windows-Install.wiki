@@ -52,12 +52,12 @@
 ~~~
 Driver\
 ├─ ☆ Install_0_Network.bat
-├─ ☆ Install_GPU_intel.bat
 ├─ ☆ Install_Assistant.bat
 ├─ ☆ Install_Eizo.bat
+├─ ☆ Install_GPU_intel.bat
 ├─ .ventoyignore
 ├── System_AnySystemName\
-│   └── ☆ Install_Chipset.js
+│   └── ☆ _Install_Chipset.js
 │   └── Intel-chipset_10.1.00001.0001\
 │       └── SetupChipset.exe
 ├── New\
@@ -79,7 +79,25 @@ Microsoft Storeアプリからインストールすると自動更新してく�
 - Auto Dark Mode ([Microsoft Store](https://apps.microsoft.com/detail/XP8JK4HZBVF435)) 7-18時でダーク
 - [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher/releases) (Win11で上部タスクバーを実現)
 - [RAMディスク作成](https://github.com/maboroshin/Windows-Install/wiki/Ram%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%81%AE%E4%B8%80%E8%A6%A7)
-- [iTunes](https://www.apple.com/jp/itunes/) 7-Zipなどで分解し、それぞれをサイレントインストール
+- [iTunes](https://www.apple.com/jp/itunes/) ([Microsoft Store](https://apps.microsoft.com/detail/9PB2MZ1ZMB1S)) 7-Zipなどで分解し、それぞれをサイレントインストール
+
+### Wingetでインストール
+ターミナル Powershell (管理者) で以下をコピペし実行
+
+Twinkle Tray
+```
+winget install 9PLJWWSV01LK
+
+```
+EarTrumpet + Auto Dark Mode
+```
+winget install 9NBLGGH516XP
+winget install XP8JK4HZBVF435
+```
+ExplorerPatcher
+```
+winget install ExplorerPatcher
+```
 
 インストール後にドライブをバックアップ
 
