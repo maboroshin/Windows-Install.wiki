@@ -18,8 +18,8 @@
 * [自作板](https://kakolog.jp/search.cgi?bbs=jisaku&q=LIVA%20Z2&gq=1)
 
 PC
-* [AKIBA PC Hotline!分類トップ](https://akiba-pc.watch.impress.co.jp/category/list.html]
-* [AKIBA PC Hotline!月別トップ](https://akiba-pc.watch.impress.co.jp/backno/top/]
+* [AKIBA PC Hotline!分類トップ](https://akiba-pc.watch.impress.co.jp/category/list.html)
+* [AKIBA PC Hotline!月別トップ](https://akiba-pc.watch.impress.co.jp/backno/top/)
   * 週刊の最後 [今週見つけた主な新製品 (2015年12月26日)](https://akiba-pc.watch.impress.co.jp/hotline/20151226/newitem.html)
 
 ## AI
