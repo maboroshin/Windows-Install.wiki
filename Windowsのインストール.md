@@ -6,19 +6,25 @@
 - ソフトウェアのインストール → ポータブル化（主にポータブルアプリで探す）
 - Windows設定 / Edge設定
 
-## イメージをUSBブートしインストール
-- [Ventoy](https://www.ventoy.net/en/download.html) でUSBメモリをフォーマットし、好きなISOファイルを入れておく。
-  - ISO [Windows 11](https://www.microsoft.com/software-download/windows11) / [Windows 10](https://www.microsoft.com/software-download/windows10) / [リリースノート](https://learn.microsoft.com/windows/release-health/)
-- [Ventoyの起動方法は「OSをライブで起動」の1と2で説明](https://github.com/maboroshin/translation/wiki/Linux-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%BF%BB%E8%A8%B3#os%E3%82%92%E3%83%A9%E3%82%A4%E3%83%96%E3%81%A7%E8%B5%B7%E5%8B%95)
-  - Ventoy起動後、F4でWindowsを起動、F5の電源でUEFIを起動できる
-  - Win 11 未対応のPCにインストールする設定: F5 の Temporary Control Settings (制御用の設定)
-  - Bypass CPU/TPM/SecureBoot check when install Windows 11 (Windows 11インストール時にCPU/TPM/セキュアブートの検査を省略)
-  - Bypass online account requirement when install Windows 11 (Windows 11インストールに必要なオンラインアカウント要求を省略)
-  - リスクはある → [Windows 11を無理やりインストールして大丈夫？](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1659484.html)
-- Windowsのインストール前に、最初に、UEFIでAHCIがオンになっていることを確認。DELLのノートPCで初期値がオフのものがあった。
-- またWindowsのパーティション設定の画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる（ディスクを初期化フォーマットするので注意: 先に使用法を理解しましょう）：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
+## インストール
 
-- バックアップと復元アプリ [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了。v8.1以降は有料化。バージョン7は[日本語化ファイルが修正されたものがある](https://nakapon.hatenablog.com/entry/2021/11/19/120423)。けど、2021年のWin11が出た直後の[v7.3.6391](https://download.macrium.com/reflect/v7/v7.3.6391/reflect_home_setup_x64.exe)が最後なので、Win11用にはv8がいいかと。2年分のバグ修正がある。
+* インストール前に、最初に、BIOS/UEFIでAHCIがオンかを確認。自作PCでは大丈夫だろうが、DELLのノートPCでは初期値がオフのものがあった。
+* Windowsのパーティション設定の画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる（ディスクを初期化フォーマットするので注意: 先に使用法を理解しよう）：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
+
+ ### イメージをUSBブートしインストール
+[Ventoy](https://www.ventoy.net/en/download.html) でUSBメモリをフォーマットし、好きなISOファイルを入れておく。
+* ISO [Windows 11](https://www.microsoft.com/software-download/windows11) / [Windows 10](https://www.microsoft.com/software-download/windows10) / [リリースノート](https://learn.microsoft.com/windows/release-health/)
+
+[Ventoyの起動方法は「OSをライブで起動」の1と2で説明](https://github.com/maboroshin/translation/wiki/Linux-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%BF%BB%E8%A8%B3#os%E3%82%92%E3%83%A9%E3%82%A4%E3%83%96%E3%81%A7%E8%B5%B7%E5%8B%95)
+* VentoyしISOを選択する以外に、F4: Windowsを起動、F5: 電源でUEFIを起動できる
+* Win 11 未対応のPCにインストールする設定: F5 の Temporary Control Settings (制御用の設定)
+* Bypass CPU/TPM/SecureBoot check when install Windows 11 (Windows 11インストール時にCPU/TPM/セキュアブートの検査を省略)
+* Bypass online account requirement when install Windows 11 (Windows 11インストールに必要なオンラインアカウント要求を省略)
+
+リスクはある → [Windows 11を無理やりインストールして大丈夫？](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1659484.html)
+
+* バックアップと復元アプリ [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了。v8.1以降は有料化。
+  * v7まで[修正された日本語化ファイルがある](https://nakapon.hatenablog.com/entry/2021/11/19/120423)。けど、Win11用にはv8がいいかと。2021年のWin11が出た直後の[v7.3.6391](https://download.macrium.com/reflect/v7/v7.3.6391/reflect_home_setup_x64.exe)が最後で、その後2年分のバグ修正がある。
 
 インストール後にドライブをバックアップ
 
@@ -172,11 +178,18 @@ XPでは ウィ スク デス ドラ マウ だけオンにしてたけど。少
 - 電源ボタンの動作を選択する - 現在利用可能ではない設定を変更 - 高速スタートアップ オフ
   - 一部PC：スリープ オフにし 休止状態 オン（先に、管理者で実行のコマンドラインで powercfg /hibernate on ）
 
-### 音声認識
+設定後にドライブをバックアップ
 
-Windows キー + Ctrl + S
+### 音声入力
 
-設定後後にドライブをバックアップ
+* マイク: 設定 - システム - サウンド - 入力 マイク
+
+* Windows [音声認識](https://support.microsoft.com/windows/83ff75bd-63eb-0b6c-18d4-6fae94050571) ([2023年12月5日に非推奨を発表](https://forest.watch.impress.co.jp/docs/news/1552486.html))
+  * Win 10 スタート - Windows 簡単操作 - 音声認識 (Win10では精度が低く、対象アプリも少ない)
+* Windows [音声アクセス](https://support.microsoft.com/topic/4dcd23ee-f1b9-4fd1-bacc-862ab611f55d) (Windows 11 22H2 以降: しかし日本語未対応)
+* Windows キー + Ctrl + S / Win + H : Win 10ではエラー「現在の言語ではディクテーションを使用できません」
+
+`WindowsでGoogle音声入力を、Googleドキュメント以外で使うには`
 
 ## Edge 設定
 
@@ -196,6 +209,8 @@ Edge を起動し初期設定
 - [DeepL](https://www.deepl.com/translator)
 - [AlternativeTo](https://alternativeto.net/)
 
+設定後にドライブをバックアップ
+
 ## Windows XP
 
 &nbsp;&nbsp;→ 「[Windows新機能](Windows新機能)」も参照
@@ -205,7 +220,7 @@ Edge を起動し初期設定
 - [hfslip まとめ](https://w.atwiki.jp/hfslip/)
 - [nLite](https://www.nliteos.com/nlite.html)
 
-Windows XP は2014年4月にサポート終了し、Windows 8.1を使ってたけど、すぐ2015年7月の Windows 10 のリリースで無償アップグレードが開始された。以降は、バックアップに戻すことが多く、インストール法は色々と忘れている。さらに今度は Windows 11 へと無償アップグレードできるんだが、ハードウェアの要件が厳しく、中身を入れ替えてないと難しいだろう。しかしまた、要件を回避し強制的にWindows 11にすることもできる。
+Windows XP は2014年4月にサポート終了し、Windows 8.1を使ってたけど、すぐ2015年7月の Windows 10 のリリースで無償アップグレードが開始された。以降は、バックアップに戻すことが多く、インストール方法は色々と忘れている。さらに Windows 11 へと無償アップグレードできる。しかしハードウェアの要件が厳しく、中身のマザーボードを入れ替えてないと難しいだろう。しかしまた、要件を回避し強制的にWindows 11にすることもできる。それでも2018年以降のPCで、メモリの増加と、HDDならSSDへと強化は必要だろう。
 
 | OS | 発売日 | 延長サポート終了日 | 年数 |
 | ---- | ---- | ---- | ---: |
