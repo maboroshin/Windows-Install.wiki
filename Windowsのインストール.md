@@ -16,9 +16,9 @@
   - Bypass online account requirement when install Windows 11 (Windows 11インストールに必要なオンラインアカウント要求を省略)
   - リスクはある → [Windows 11を無理やりインストールして大丈夫？](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1659484.html)
 - Windowsのインストール前に、最初に、UEFIでAHCIがオンになっていることを確認。DELLのノートPCで初期値がオフのものがあった。
-- またWindowsのパーティション設定の画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
+- またWindowsのパーティション設定の画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる（ディスクを初期化フォーマットするので注意: 先に使用法を理解しましょう）：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
 
-- バックアップと復元アプリ [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了。v8.1は有料化。バージョン7は[日本語化ファイルが修正されたものがある](https://nakapon.hatenablog.com/entry/2021/11/19/120423)。けど、2021年のWin11が出た直後の[v7.3.6391](https://download.macrium.com/reflect/v7/v7.3.6391/reflect_home_setup_x64.exe)が最後なので、Win11用にはv8がいいかと。2年分のバグ修正があるかと。
+- バックアップと復元アプリ [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了。v8.1以降は有料化。バージョン7は[日本語化ファイルが修正されたものがある](https://nakapon.hatenablog.com/entry/2021/11/19/120423)。けど、2021年のWin11が出た直後の[v7.3.6391](https://download.macrium.com/reflect/v7/v7.3.6391/reflect_home_setup_x64.exe)が最後なので、Win11用にはv8がいいかと。2年分のバグ修正がある。
 
 インストール後にドライブをバックアップ
 
@@ -43,11 +43,11 @@
 
 フォルダ構成は以下で想定。ファイル名は例で、バージョン番号は自動補完される。構文を簡単にするためフォルダ名は空白なしで作成。
 <br>☆: 手動で実行するファイル
-- Install_Chipset.js : 一番最初に実行すべき。古いバージョンでなく不明なデバイスになってる可能性がある。
-- Install_0_Network.bat : 先にネットワークにつなげたい。
-- Install_GPU_intel.bat : 表示に問題がなければ、インストールがひと段落してからでもいい。
-- Install_Assistant.bat : 最新ドライバーの更新を検出する目的。主に使うPCにのみ入っていればいい。
-- Install_Eizo.bat : Eizoのモニターを使っている場合のみ。
+* Install_Chipset.js : 一番最初に実行すべき。古いバージョンでなく不明なデバイスになってる可能性がある。
+* Install_0_Network.bat : 先にネットワークにつなげたい。
+* Install_GPU_intel.bat : 表示に問題がなければ、インストールがひと段落してからでもいい。
+* Install_Assistant.bat : 最新ドライバーの更新を検出する目的。主に使うPCにのみ入っていればいい。
+* Install_Eizo.bat : Eizoのモニターを使っている場合のみ。
 
 ~~~
 Driver\
@@ -71,13 +71,22 @@ Driver\
     └── SIS1117_Setup.exe
 ~~~
 
+### Script フォルダ
+
+* _del.js : 不要なファイルとフォルダを削除。delList.txtの各行が削除対象。
+* _lnk.js : リンクを作成。送る (SendTo) に getFullPath.js を登録。
+* delList.txt
+* getFullPath.js : ドロップしたファイルのフルパスをコピーする。delList.txt への登録を補助。
+
 ## ソフトウェア
 
+- ポータブル版や、[PortableApps.com](https://portableapps.com/ja)（私が翻訳をかなり改善） を使い別のドライブに置いておけばインストールする必要がない。
+
 Microsoft Storeアプリからインストールすると自動更新してくれる
-- 輝度調整 Twinkle Tray ([Microsoft Store](https://apps.microsoft.com/detail/9PLJWWSV01LK)) (対応するモニタのみ)
+- 輝度調整 Twinkle Tray ([Microsoft Store](https://apps.microsoft.com/detail/9PLJWWSV01LK)) (対応モニタのみ)
 - 音量調整 EarTrumpet ([Microsoft Store](https://apps.microsoft.com/detail/9NBLGGH516XP))
-- Auto Dark Mode ([Microsoft Store](https://apps.microsoft.com/detail/XP8JK4HZBVF435)) 7-18時でダーク
-- [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher/releases) (Win11で上部タスクバーを実現)
+- Auto Dark Mode ([Microsoft Store](https://apps.microsoft.com/detail/XP8JK4HZBVF435)) 7-18時以降ダークモードに（以上3アプリは私が日本語化）
+- [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher/releases) (Win11で上部タスクバーを実現: リンク先の注意は必読)
 - [iTunes](https://www.apple.com/jp/itunes/) ([Microsoft Store](https://apps.microsoft.com/detail/9PB2MZ1ZMB1S)) または7-Zipなどで分解し、それぞれをサイレントインストール
 
 非 Microsoft Store
@@ -102,8 +111,6 @@ winget install ExplorerPatcher
 ```
 
 インストール後にドライブをバックアップ
-
-- ポータブルアプリ版を使ったり、[PortableApps.com](https://portableapps.com/ja)（私が翻訳をだいぶ改善） を使い別のドライブに置いておけばインストールする必要がない。
 
 ## 設定
 
@@ -191,20 +198,23 @@ Edge を起動し初期設定
 
 ## Windows XP
 
+&nbsp;&nbsp;→ 「[Windows新機能](Windows新機能)」も参照
+
 **Windows XP**では、プロダクトキーの入力、サービスパックのインストールなど、より面倒だったので以下のアプリで統合していた。
 
 - [hfslip まとめ](https://w.atwiki.jp/hfslip/)
 - [nLite](https://www.nliteos.com/nlite.html)
 
-Windows XP は2014年4月にサポート終了し、Windows 8.1を使ってたと思うけど、すぐ2015年7月の Windows 10 のリリースで無償アップグレードが開始された。それからWindows 10だった。ちょっと色々忘れている。今度は Windows 11 が長くなるのか？
+Windows XP は2014年4月にサポート終了し、Windows 8.1を使ってたけど、すぐ2015年7月の Windows 10 のリリースで無償アップグレードが開始された。以降は、バックアップに戻すことが多く、インストール法は色々と忘れている。さらに今度は Windows 11 へと無償アップグレードできるんだが、ハードウェアの要件が厳しく、中身を入れ替えてないと難しいだろう。しかしまた、要件を回避し強制的にWindows 11にすることもできる。
 
-| OS | 発売日 | 延長サポート終了日 |
-| ---- | ---- | ---- |
-| Windows XP | 2001年12月31日 | 2014年4月 |
-| Windows Vista | 2007年1月25日 | 2017年4月 |
-| Windows 7 | 2009年10月22日 | 2020年1月 |
-| Windows 8/8.1 | 2012年10月30日 | 2023年1月 |
-| Windows 10 | 2015年7月29日 | 2025年10月14日 |
+| OS | 発売日 | 延長サポート終了日 | 年数 |
+| ---- | ---- | ---- | ---: |
+| Windows XP | 2001年10月25日 | 2014年4月 | 12.5年 |
+| Windows Vista | 2007年1月30日 | 2017年4月 | 10年 |
+| Windows 7 | 2009年10月22日 | 2020年1月 | 10年 |
+| Windows 8/8.1 | 2012年10月26日 | 2023年1月 | 10年 |
+| Windows 10 | 2015年7月29日 | 2025年10月14日 | 10年 |
+| Windows 10 | [無償で1年間延長](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2033815.html) [設定](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2033815.html) | 2026年10月13日 | 11年 |
 | Windows 11 | 2021年10月5日 | |
 
 ※ Windows 10 上のEdgeは、少なくとも2028年10月までサポート
