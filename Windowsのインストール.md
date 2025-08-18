@@ -9,6 +9,7 @@
 ## インストール
 
 * [Windows バックアップをしておくとインストール時に設定を復元できる](https://pc.watch.impress.co.jp/docs/topic/feature/1651862.html)
+  * [移行されないデータ](https://pc.watch.impress.co.jp/docs/topic/feature/1472193.html#c05): Win10から復元するには、IMEの辞書、壁紙、ピン留め、インストールアプリ、音楽・動画などはこの機能でバックアップされてない
 * インストール前に、最初に、BIOS/UEFIでAHCIがオンかを確認。オンで読み書きが高速化。たいてい大丈夫だろうが、2019年発売のDELLのノートPCでは初期値がオフのものがあった。
 * Windowsのパーティション設定の画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる（ディスクを初期化フォーマットするので注意: 先に使用法を理解しよう）：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
 
