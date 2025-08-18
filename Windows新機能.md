@@ -33,7 +33,7 @@
 * より高度なAI統合機能の追加
 * 2025年5月 エクスプローラー高速化 (KB5055627)
 * 2025年6月以降 メモ帳がMarkdownに対応
-  * サブスクしていればAIでの生成にも対応
+  * サブスクしていればAIでの文章生成にも対応
 * 2025年3月以降: フォント Noto (Win10も/イタリック体もあり)
   * [Chromeが自動設定し戻し方](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2006058.html) / [逆にNotoに揃える](https://pc.watch.impress.co.jp/docs/column/config/2006241.html)
 * [パスワード管理ツールの統合](https://pc.watch.impress.co.jp/docs/news/2027182.html)
