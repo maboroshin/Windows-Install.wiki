@@ -9,11 +9,11 @@
 
 ## Windows 11
 
-* WSH: VBScript
-  * [2023年に非推奨に。2027年予定で無効化され .vbs が使えなくなる](https://forest.watch.impress.co.jp/docs/news/1593925.html)
-* WSH: Jscript
+* WSH: **Jscript** (Windows操作用のJavaScript)
   * 2025年7月発表、[24H2で、JscriptではなくJScript9Legacyが既定のスクリプトエンジンに](https://forest.watch.impress.co.jp/docs/news/2030817.html)
   * JScript9Legacy: WScript.quit() が使えない？（詳細未調査）
+* WSH: VBScript
+  * [2023年に非推奨に。2027年予定で無効化され .vbs が使えなくなる](https://forest.watch.impress.co.jp/docs/news/1593925.html)
 * 音声認識: [2023年12月5日に非推奨に](https://forest.watch.impress.co.jp/docs/news/1552486.html)。代わりは音声アクセスだが、日本語には未対応
 * 将来導入予定: [msedit](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2020062.html)
 
@@ -31,8 +31,8 @@
 2025年10月？。Win11の最終版ではと噂。2027年10月でサポート終了？
 * 新しいウィジェット機能
 * より高度なAI統合機能の追加
-* 2025年5月 エクスプローラー高速化 (KB5055627)
-* 2025年6月以降 メモ帳がMarkdownに対応
+* 2025年5月: **エクスプローラー高速化** (KB5055627)
+* 2025年6月以降: メモ帳: **Markdownに対応**
   * サブスクしていればAIでの文章生成にも対応
 * 2025年3月以降: フォント Noto (Win10も/イタリック体もあり)
   * [Chromeが自動設定し戻し方](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2006058.html) / [逆にNotoに揃える](https://pc.watch.impress.co.jp/docs/column/config/2006241.html)
@@ -44,37 +44,37 @@
 
 2024年10月 [まとめ](https://pc.watch.impress.co.jp/docs/topic/feature/1628760.html)
 * Wi-Fi 7対応: 電波法では2023年12月に許可済み
-* スマホをワイヤレスカメラに
-* 7-Zipに圧縮も可能に
+* **スマホをワイヤレスカメラに**
+* 圧縮: **7-Zip圧縮**なども可能に
 * Cortana削除、ワードパッド削除
 * [ペイント3D非推奨でStoreから削除](https://forest.watch.impress.co.jp/docs/news/1615721.html)
-* ターミナル: sudo (管理者権限でターミナルを起動しなくても、管理権限で実行)
+* ターミナル: **sudo** (管理者権限でターミナルを起動しなくても、管理権限で実行)
 
 ### Windows 11 23H2
 
 2023年10月 [まとめ](https://pc.watch.impress.co.jp/docs/topic/feature/1544477.html)
-* チャットAI: [Copilot](https://forest.watch.impress.co.jp/docs/news/1578316.html) (Win10も)
+* チャットAI: [**Copilot**](https://forest.watch.impress.co.jp/docs/news/1578316.html) (Win10も)
   * WindowsとEdgeに、Edgeでは画像生成も(要ログイン)
 * エクスプローラーの新UI ギャラリーなど
-* Windowsバックアップ: 設定やファイルなどをクラウド同期
-* Snipping Tool: 画像から文字列を抽出可能に
-* モニターの輝度: コンテンツに基づき調整
+* **Windowsバックアップ**: 設定やファイルなどをクラウド同期
+* Snipping Tool: **画像から文字列を抽出**可能に
+* モニターの**輝度**: コンテンツに基づき調整
 * パスキー: 認証情報を保存
-* 開発者ホーム: Visual StudioやGitなどのアプリを簡単にインストール
-* ライブキャプション: 字幕生成 Win + Ctrl + L ([日本語は2023年7月から](https://pc.watch.impress.co.jp/docs/news/1510378.html))
+* **開発者ホーム**: Visual StudioやGitなどのアプリを簡単にインストール
+* **ライブキャプション**: 字幕生成 Win + Ctrl + L ([日本語は2023年7月から](https://pc.watch.impress.co.jp/docs/news/1510378.html))
 * [Phone Link: iOSの連携](https://forest.watch.impress.co.jp/docs/news/1496886.html) (旧称 スマホ同期)
 
 ### Windows 11 22H2
 
 2022年10月 [まとめ](https://pc.watch.impress.co.jp/docs/topic/feature/1441763.html)
-* Android用Windowsサブシステム: Amazonストア経由でAndroid用アプリをインストール 日本でも利用可能に
+* **Android用Windowsサブシステム**: Amazonストア経由でAndroid用アプリをインストール 日本でも利用可能に
 * エクスプローラー: タブ機能を追加
-   *7-zip, rar, tar, gz の解凍
+   * **7-zip**, rar, tar, gz の解凍
 * タスクバーの改善、ドラッグ＆ドロップ機能の復活
 * スナップレイアウトの強化 / 新しいスタートメニューの改良（固定ピンの整理など）
-* 近距離共有: Bluetoothオフでもネットワーク経由で共有可能に (ネットワークプロファイルがプライベートで)
+* 近距離共有: Bluetoothオフでも**ネットワーク経由で共有**可能に (ネットワークプロファイルがプライベートで)
 * Microsoft Teamsがタスクバーに統合
-* クイックアシスト: Win11にも搭載
+* **クイックアシスト**: Win11にも搭載
 
 ### Windows 11 21H2
 
@@ -82,7 +82,7 @@
 * デザイン言語 Fluent Design
 * 中央寄せのスタートメニューと新タスクバー
 * [スナップレイアウト](https://pc.watch.impress.co.jp/docs/column/win11tec/1367619.html): シェイクは標準では無効化
-* Wi-Fi 6E の6GHz対応: 2022年9月以降に日本の電波法で許可される
+* **Wi-Fi 6E** の6GHz対応: 2022年9月以降に日本の電波法で許可される
 
 ## Windows 10
 
@@ -100,18 +100,18 @@
 * ブラウザ: 旧 Edge なし
 
 ### May 2020 Update（2004/20H1）／October 2020 Update（20H2）
-* Windows Subsystem for Linux 2（WSL2）: Linuxを動かす (2004)
-* Wi-Fi 6 とWPA3対応 (2004)
+* **Windows Subsystem for Linux 2**（**WSL2**）: Linuxを動かす (2004)
+* **Wi-Fi 6** と **WPA3** 対応 (2004)
 * ブラウザ: 新 Edge (Chromiumベースに変更)（20H2）
 
 ### May 2019 Update（1903）／November 2019 Update（1909）
 * ライトテーマ (1903)
-* サンドボックス (1903)
+* **サンドボックス** (1903)
 * Windows Searchの強化 (1909)
 
 ### October 2018 Update (1809)
-* ダークモード
-* クリップボード履歴 / クラウドで複数端末でも同期 : Win + V
+* **ダークモード**
+* **クリップボード履歴** / クラウドで複数端末でも同期 : Win + V
 
 ### April 2018 Update（1803）
 * タイムライン: 過去30日間に開いたファイルやサイトの履歴
@@ -155,9 +155,9 @@
 * 全画面のスタートメニュー（不評）
 * Windowsストア
 * 音声AIアシスタント: Cortana (コルタナ, Win8.1)
-* ISOをマウント
+* **ISOをマウント**
 * Internet Explorer（IE）11 (Win8.1とWin10:2022年にサポート終了)
-* ☆USB3.0対応 (高速)
+* ☆**USB3.0対応** (高速)
 
 ### Windows 7
 2009年10月22日 - 2020年1月サポート終了
@@ -179,11 +179,11 @@
 
 [2001年10月25日リリース](https://pc.watch.impress.co.jp/docs/article/20011025/xp2.htm) - [2014年4月9日サポート終了](https://pc.watch.impress.co.jp/docs/news/643545.html)
 * 新しいUI: Luna
-* ☆ClearTypeフォントで、液晶画面での視認性向上
-  * ☆フォント メイリオ 2008年 (Vistaに標準搭載)
-* PowerShell (2003年)
-* ウイルス対策: Windows Defender (2005年) これ以降、Windowsにウイルス対策ソフト入り
-* リモートアシスタンス: ほかの端末から操作してもらう
+* ☆**ClearType**フォントで、液晶画面での視認性向上
+  * ☆フォント **メイリオ** 2008年 (Vistaに標準搭載)
+* **PowerShell** (2003年)
+* ウイルス対策: **Windows Defender** (2005年) これ以降、Windowsにウイルス対策ソフト入り
+* **リモートアシスタンス**: ほかの端末から操作してもらう
 * リモートデスクトップ (Pro版のみ): Terminal Service経由でログイン（RDP Wrapperで同時1人の制限を解除/Server版で複数ユーザー同時ログイン）
 * 64bit版 (2005年) : 32bit版では、メモリの上限が4GBまでだった (2010年前後:メモリが安く使えない領域をRAMディスクにし使った)
 * ファイルシステム: GPTのパーティション方式の普及で、従来のMBRのドライブの上限2TBを超えた（2010年前後）
@@ -198,7 +198,7 @@
   * ファイルシステム: NTFSでより破損しにくく堅牢に
 * 32bitだが16bitを含む: Windows 95 -> Windows 98 -> Windows Me (**2000年9月**)
   * ファイルシステム: FAT32で1ファイル4GBまで
-  * ☆WSH (Windows Scripting Host) : JScript (WindowsのJavaScript) とVBscriptによる、より高度なバッチファイル (JavaScriptかVB構文でWindowsの機能にアクセスできる) JavaScriptは、EcmaScript (ES) のES3程度と古いため最近の記法は使えない
+  * ☆**WSH** (Windows Scripting Host) : JScript (WindowsのJavaScript) とVBscriptによる、より高度なバッチファイル (JavaScriptかVB構文でWindowsの機能にアクセスできる) JavaScriptは、EcmaScript (ES) のES3程度と古いため最近の記法は使えない
   * リモートデスクトップ NetMeeting経由で画面共有
 
 それ以前の、16bit: Windows 2.0 から Windows 3.1 / 1984年の Apple Macintosh が初の大衆向けにGUIのあるパーソナルコンピュータ
