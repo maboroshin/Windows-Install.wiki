@@ -8,7 +8,8 @@
 
 ## インストール
 
-* インストール前に、最初に、BIOS/UEFIでAHCIがオンかを確認。自作PCでは大丈夫だろうが、DELLのノートPCでは初期値がオフのものがあった。
+* [Windows バックアップをしておくとインストール時に設定を復元できる](https://pc.watch.impress.co.jp/docs/topic/feature/1651862.html)
+* インストール前に、最初に、BIOS/UEFIでAHCIがオンかを確認。オンで読み書きが高速化。たいてい大丈夫だろうが、2019年発売のDELLのノートPCでは初期値がオフのものがあった。
 * Windowsのパーティション設定の画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる（ディスクを初期化フォーマットするので注意: 先に使用法を理解しよう）：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
 
  ### イメージをUSBブートしインストール
@@ -17,11 +18,12 @@
 
 [Ventoyの起動方法は「OSをライブで起動」の1と2で説明](https://github.com/maboroshin/translation/wiki/Linux-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%BF%BB%E8%A8%B3#os%E3%82%92%E3%83%A9%E3%82%A4%E3%83%96%E3%81%A7%E8%B5%B7%E5%8B%95)
 * VentoyしISOを選択する以外に、F4: Windowsを起動、F5: 電源でUEFIを起動できる
-* Win 11 未対応のPCにインストールする設定: F5 の Temporary Control Settings (制御用の設定)
+* Win 11 未対応のPCにインストールする設定: F5 の Temporary Control Settings (制御用の設定: この私の翻訳でVentoyに提出済みではある)
 * Bypass CPU/TPM/SecureBoot check when install Windows 11 (Windows 11インストール時にCPU/TPM/セキュアブートの検査を省略)
+  * リスクはある → [Windows 11を無理やりインストールして大丈夫？](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1659484.html)
 * Bypass online account requirement when install Windows 11 (Windows 11インストールに必要なオンラインアカウント要求を省略)
 
-リスクはある → [Windows 11を無理やりインストールして大丈夫？](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1659484.html)
+[俺はローカルアカウントで使いたいんだよ！](https://pc.watch.impress.co.jp/docs/topic/feature/2036750.html)
 
 * バックアップと復元アプリ [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了。v8.1以降は有料化。
   * v7まで[修正された日本語化ファイルがある](https://nakapon.hatenablog.com/entry/2021/11/19/120423)。けど、Win11用にはv8がいいかと。2021年のWin11が出た直後の[v7.3.6391](https://download.macrium.com/reflect/v7/v7.3.6391/reflect_home_setup_x64.exe)が最後で、その後2年分のバグ修正がある。
@@ -45,7 +47,7 @@
 
 ### フォルダー構成
 
-→ [こちらからダウンロード](https://github.com/maboroshin/Windows-Install): 各種インストーラーを配置し、バッチファイルを実行すればサイレントインストールを実行します。すべて終わったらWindowsを再起動します。
+→ [こちらからダウンロード](https://github.com/maboroshin/Windows-Install): 各種インストーラーを配置し、各バッチファイルを実行すればサイレントインストールを実行します。すべて終わったらWindowsを再起動します。
 
 フォルダ構成は以下で想定。ファイル名は例で、バージョン番号は自動補完される。構文を簡単にするためフォルダ名は空白なしで作成。
 <br>☆: 手動で実行するファイル
@@ -94,6 +96,8 @@ Microsoft Storeアプリからインストールすると自動更新してく�
 - Auto Dark Mode ([Microsoft Store](https://apps.microsoft.com/detail/XP8JK4HZBVF435)) 7-18時以降ダークモードに（以上3アプリは私が日本語化）
 - [ExplorerPatcher](https://github.com/valinet/ExplorerPatcher/releases) (Win11で上部タスクバーを実現: リンク先の注意は必読)
 - [iTunes](https://www.apple.com/jp/itunes/) ([Microsoft Store](https://apps.microsoft.com/detail/9PB2MZ1ZMB1S)) または7-Zipなどで分解し、それぞれをサイレントインストール
+- ほか要インストールのアプリ、各種の開発環境を含む
+- [UniGetUI](https://github.com/valinet/ExplorerPatcher/releases) ([Microsoft Store](https://apps.microsoft.com/detail/XPFFTQ032PTPHF)) (インストールアプリの管理＆バンドルとして組み合わせを保存できる)
 
 非 Microsoft Store
 - [RAMディスク作成](https://github.com/maboroshin/Windows-Install/wiki/Ram%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%81%AE%E4%B8%80%E8%A6%A7) Imdiskの派生版か、QILING
@@ -184,12 +188,19 @@ XPでは ウィ スク デス ドラ マウ だけオンにしてたけど。少
 
 * マイク: 設定 - システム - サウンド - 入力 マイク
 
-* Windows [音声認識](https://support.microsoft.com/windows/83ff75bd-63eb-0b6c-18d4-6fae94050571) ([2023年12月5日に非推奨を発表](https://forest.watch.impress.co.jp/docs/news/1552486.html))
-  * Win 10 スタート - Windows 簡単操作 - 音声認識 (Win10では精度が低く、対象アプリも少ない)
-* Windows [音声アクセス](https://support.microsoft.com/topic/4dcd23ee-f1b9-4fd1-bacc-862ab611f55d) (Windows 11 22H2 以降: しかし日本語未対応)
-* Windows キー + Ctrl + S / Win + H : Win 10ではエラー「現在の言語ではディクテーションを使用できません」
+* Windows [音声認識](https://support.microsoft.com/windows/83ff75bd-63eb-0b6c-18d4-6fae94050571) ([2023年12月5日に非推奨を発表し、音声アクセスを案内](https://forest.watch.impress.co.jp/docs/news/1552486.html))
+  * Windows キー + Ctrl + S (Win 10では 音声認識をセットアップ)
+  * [音声認識コマンドの一覧](https://go.microsoft.com/fwlink/?LinkId=243077)
+  * Win 10: スタート - Windows 簡単操作 - 音声認識 (Win10では精度が低く、対象アプリも少ない)
+  * 音声認識を停止「聞き取りを停止」
+  * 音声認識を再開「聞き取りを開始」/または手動では、マイクボタン または Win + Ctrl
+* Windows [音声アクセス](https://support.microsoft.com/topic/4dcd23ee-f1b9-4fd1-bacc-862ab611f55d) (Windows 11 22H2 以降: しかしまだ日本語未対応)
 
-`WindowsでGoogle音声入力を、Googleドキュメント以外で使うには`
+* [音声入力](https://support.microsoft.com/windows/fec94565-c4bd-329d-e59a-af033fa5689f) (Windows 11)
+  * Win + H
+  * Win 10ではエラー: 現在の言語ではディクテーションを使用できません (Win 10では、日本語は対象言語ではない: 上記リンク参照)
+
+AIに聞こう: `WindowsでGoogle音声入力を、Googleドキュメント以外で使うには`
 
 ## Edge 設定
 
