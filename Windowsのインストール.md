@@ -18,7 +18,7 @@
 * ISO [Windows 11](https://www.microsoft.com/software-download/windows11) / [Windows 10](https://www.microsoft.com/software-download/windows10) / [リリースノート](https://learn.microsoft.com/windows/release-health/)
 
 [Ventoyの起動方法は「OSをライブで起動」の1と2で説明](https://github.com/maboroshin/translation/wiki/Linux-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%BF%BB%E8%A8%B3#os%E3%82%92%E3%83%A9%E3%82%A4%E3%83%96%E3%81%A7%E8%B5%B7%E5%8B%95)
-* VentoyしISOを選択する以外に、F4: Windowsを起動、F5: 電源でUEFIを起動できる
+* VentoyではISOを選択する以外に、F4: Windowsを起動、F5: 電源でUEFIを起動できる
 * Win 11 未対応のPCにインストールする設定: F5 の Temporary Control Settings (制御用の設定: この私の翻訳でVentoyに提出済みではある)
 * Bypass CPU/TPM/SecureBoot check when install Windows 11 (Windows 11インストール時にCPU/TPM/セキュアブートの検査を省略)
   * リスクはある → [Windows 11を無理やりインストールして大丈夫？](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1659484.html)
