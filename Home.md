@@ -5,8 +5,8 @@
 * [最適化](最適化)
 
 ほかの情報
-* [アプリ探索](../../translation/wiki/アプリ探索)
 * [Windows新機能](Windows新機能)
+* [アプリ探索](../../translation/wiki/アプリ探索)
 * [Quikview](Quikview) の調査 : おまけ
 
 ## 検索
@@ -26,4 +26,4 @@ PC
 
 捏造が多いのですぐに検証できたほうがいい
 * [Perplexity](https://perplexity.ai) : 検証しやすい。
-* Gemini : × 出典を検証できない。古いiOS15でも唯一Safariから利用できる。（しかしXアプリからGrokが最良）
+* Gemini : × 出典を検証できない。古いiOS15でも唯一Safariから利用できる。（しかしiOS15ではXアプリからGrokが最良）
