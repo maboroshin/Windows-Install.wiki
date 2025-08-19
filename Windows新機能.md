@@ -11,11 +11,12 @@
 
 * WSH: **Jscript** (Windows操作用のJavaScript)
   * 2025年7月発表、[24H2で、JscriptではなくJScript9Legacyが既定のスクリプトエンジンに](https://forest.watch.impress.co.jp/docs/news/2030817.html)
-  * JScript9Legacy: WScript.quit() が使えない？（詳細未調査）
+  * JScript9Legacy: WScript.quit() が使えない？: [WSH JScript Chakra](https://inemaru.hatenablog.com/entry/2018/04/05/055557)(イネマル) / [WSHでChakraエンジンが使えなくなった](https://qiita.com/TETSURO1999/items/37445f87bea043144747)(TETSURO1999)
 * WSH: VBScript
-  * [2023年に非推奨に。2027年予定で無効化され .vbs が使えなくなる](https://forest.watch.impress.co.jp/docs/news/1593925.html)
+  * [2023年に非推奨に。2027年予定で無効化され .vbs が使えなくなり将来削除](https://forest.watch.impress.co.jp/docs/news/1593925.html)
 * 音声認識: [2023年12月5日に非推奨に](https://forest.watch.impress.co.jp/docs/news/1552486.html)。代わりは音声アクセスだが、日本語には未対応
-* 将来導入予定: [msedit](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2020062.html)
+  * 音声入力: Windows 11では Win + H で目的である音声入力使えるのでヨシ
+* 将来導入予定: [msedit](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2020062.html) DOS用エディタ
 
 ### Copilot+ PC
 40TOPS以上の性能のNPU（ニューラルプロセッシングユニット）を搭載したCPUでは、Windowsに追加のAI機能がある。2024年6月にMicrosoftが性能基準を発表。
@@ -90,52 +91,52 @@
 <br>依然として[世界の半分は10](https://pc.watch.impress.co.jp/docs/news/2030227.html)なので、[無償で1年間延長サポート](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2033815.html)となった（[設定](https://forest.watch.impress.co.jp/docs/serial/yajiuma/2033815.html)）
 <br>Windows 10 上のEdgeは、[少なくとも2028年10月までサポート](https://forest.watch.impress.co.jp/docs/news/2038428.html)(2025年時点)
 
-### 22H2
+### 22H2 (2022 Update)
 
 * Internet Explorer（IE）11 ([2022年6月15日](https://forest.watch.impress.co.jp/docs/news/1325704.html) Win10の**iexplore.exe**はEdgeにリダイレクト)
 
-### November 2021 Update（21H2）
+### 21H2 (November 2021 Update)
 
-### May 2021 Update（21H1）
+### 21H1 (May 2021 Update)
 * ブラウザ: 旧 Edge なし
 
-### May 2020 Update（2004/20H1）／October 2020 Update（20H2）
+### 2004/20H1 (May 2020 Update)／20H2 (October 2020 Update)
+
+[2003ではなく2004](https://forest.watch.impress.co.jp/docs/news/1220951.html)
 * **Windows Subsystem for Linux 2**（**WSL2**）: Linuxを動かす (2004)
-* **Wi-Fi 6** と **WPA3** 対応 (2004)
+* **Wi-Fi 6** と **WPA3** 対応 (2004) : Wi-Fi6のほうが同時接続数が増えても強い/古いWPA2はKRACK攻撃で読み取られる可能性
 * ブラウザ: 新 Edge (Chromiumベースに変更)（20H2）
 
-### May 2019 Update（1903）／November 2019 Update（1909）
+### 1903 (May 2019 Update)／1909 (November 2019 Update)
 * ライトテーマ (1903)
 * **サンドボックス** (1903)
 * Windows Searchの強化 (1909)
 
-### October 2018 Update (1809)
+### 1809 (October 2018 Update)
 * **ダークモード**
 * **クリップボード履歴** / クラウドで複数端末でも同期 : Win + V
 
-### April 2018 Update（1803）
+### 1803 (April 2018 Update)
 * タイムライン: 過去30日間に開いたファイルやサイトの履歴
 * [近距離共有](https://pc.watch.impress.co.jp/docs/topic/feature/2012680.html) (Wi-FiやBluetoothでファイル共有)
 * 集中モード: 通知の管理
 
-### Fall Creators Update（1709, 2017年）
+### 1709 (Fall Creators Update)
 * OneDriveファイルオンデマンド: 必要なときだけダウンロード
 * スマートフォン連携: Androidとファイルやり取り、通話
 * フォント UDデジタル教科書体
 
-### Creators Update（1703, 2017年）
+### 1703 (Creators Update)
 * ペイント3D (3D描画 2024年に非推奨に)
 * 混合現実（Mixed Reality）→ [2023年に中止を発表](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1557715.html)
 * ゲームモード
 * 夜間モード（ブルーライト軽減）
 
-### Anniversary Update（1607, 2016年）
-
+### 1607 (Anniversary Update)
 * クイックアシスト: クイックアシスト同士で接続可能。ほかの端末から操作してもらうリモートアシスタンスの新版
 * スケッチ Windows Ink
 
-### 1507 / November Update (1511)
-
+### 1507 / 1511 (November Update)
 * スタートメニュー改善: 従来型 + タイル型
 * 新ブラウザ: Edge
 * UWP (ユニバーサルWindowsプラットフォーム): 
@@ -173,7 +174,7 @@
 * セキュリティ: ユーザーアカウント制御 (UAC) / BitLocker
 * 高速化: SuperFetch / ReadyBoost (共にWin 7からSSDでは無効)
 * ☆画面保存: Snipping Tool (Windows キー + Shitft + S)
-* ☆DVD-R/DVD-RW/DVD-R DL, DVD+R/DVD+RW/DVD+R DL, SP2からBD-R/BD-RE 各DLも対応 (Blu-ray:BD再生にはWin11でも要アプリ)
+* メディア書き込み: ☆DVD-R/DVD-RW/DVD-R DL, DVD+R/DVD+RW/DVD+R DL, SP2からBD-R/BD-RE 各DLも対応 (Blu-ray:BD再生にはWin11でも要アプリ)
 
 ## Windows XP
 
@@ -188,7 +189,7 @@
 * 64bit版 (2005年) : 32bit版では、メモリの上限が4GBまでだった (2010年前後:メモリが安く使えない領域をRAMディスクにし使った)
 * ファイルシステム: GPTのパーティション方式の普及で、従来のMBRのドライブの上限2TBを超えた（2010年前後）
 * USB 2.0対応
-* CD-R/CD-RW/DVD-RAMに標準対応
+* メディア書き込み: CD-R/CD-RW/DVD-RAMに標準対応
 
 ### Windows Me
 
