@@ -168,7 +168,7 @@ v4.4.3 NTFS
 | RND 4K Q32| 270 | 230 |
 | RND 4K Q1 | 253 | 261 |
 
-* バージョン3.4.8（2016年）が無料版の最終バージョン: [freesoft 100](https://freesoft-100.com/review/softperfectramdisk.html) (アーカイブ)[https://web.archive.org/web/20250623090845/https://freesoft-100.com/download/softperfectramdisk/], [filehippo](https://filehippo.jp/download_softperfect-ram-disk/3.4.8/) :[Windows 11でも動く](https://nomuinu.net/ramdisk-win11/)
+* バージョン3.4.8（2016年）が無料版の最終バージョン: [freesoft 100](https://freesoft-100.com/review/softperfectramdisk.html) ([アーカイブ](https://web.archive.org/web/20250623090845/https://freesoft-100.com/download/softperfectramdisk/)), [filehippo](https://filehippo.jp/download_softperfect-ram-disk/3.4.8/) :[Windows 11でも動く](https://nomuinu.net/ramdisk-win11/)
 
 有償版のバージョン4は[マルチスレッド](https://tech-win.jp/2024/06/02/ramdisk%E3%81%AE%E5%AE%9F%E7%94%A8%E7%9A%84%E3%81%AA%E5%88%A9%E7%94%A8%E3%81%A8%E3%83%91%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%B3%E3%82%B9%E6%A4%9C%E8%A8%BC%E9%AB%98%E9%80%9F%E3%81%AA%E3%83%87/)でめっちゃくちゃ高速になる。
 
