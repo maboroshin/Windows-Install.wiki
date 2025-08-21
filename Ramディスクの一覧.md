@@ -16,9 +16,10 @@
 | PCIe 4.0 | 7,880MB/秒 |
 | PCIe 5.0 | 15,750MB/秒|
 
-SEQ 連続した大きなファイル、RND ランダムに小さなファイルを読み込み実際の使用に近い。Q1は並列処理なし。
+SEQ : 連続した大きなファイル、RND : ランダムに小さなファイルを読み込み実際の使用に近い。Q1は並列処理なし。
 
 PCIe 3.0接続のM.2 SSD
+<br>書き込みが遅い
 <!--1GiB書き込み-->
 | | Read MB/s | Write MB/s |
 | ---- | ---: | ---: |
@@ -85,15 +86,14 @@ QILING Disk Master の日本語の翻訳が酷い。
 
 ## ImDisk Toolkit
 
-実際の使用量に応じて、指定サイズ以下ならメモリ使用量を減少させることができる。[日本語訳を提出しておいた](https://sourceforge.net/p/aim-toolkit/tickets/3/)（開発停滞なので本家に内蔵されるかは不明）。手動での **ImDisk Toolkit 日本語化** は、`C:\Program Files\ImDisk\lang.txt` の内容を、提出先の japanese.txt （2個目）で上書きすれば日本語で表示される。メモ帳を右クリックして、管理者として実行して開いて、中身をコピペしないと上書きできないかも。 
+実際の使用量に応じて、指定サイズ以下ならメモリ使用量を減少させることができる。ただし不安定さが増すっぽい。
+通常設定では、電源を切るときに内容保存なので、不意に電源が落ちるシステムには向かない。派生版が出ているのでそれがいいかも。 /Silent でサインレントインストールできるみたいだが、実際にどう使う？
 
-/Silent でサインレントインストールできるみたいだが、実際にどう使う？
+[日本語訳を提出しておいた](https://sourceforge.net/p/aim-toolkit/tickets/3/)（開発中止なので本家に内蔵されるかは不明）。手動での **ImDisk Toolkit 日本語化** は、`C:\Program Files\ImDisk\lang.txt` の内容を、提出先の japanese.txt （2個目）で上書きすれば日本語で表示される。メモ帳を右クリックして、管理者として実行して開いて、中身をコピペしないと上書きできないかも。 
 
 管理者権限での不具合が出るため、AIM Toolkitに移行したらしい。
 * ImDisk ドライバは、Win32 API関数の問題が起こることがあり、一部のアプリは問題を起こす（tmcdosより）。修正されることはない（下記Wikiより）Windows アップデートに失敗することがある。
 * Windows 11 24H2以降、ImDiskボリュームからファイルを管理者権限で実行できない。（下記Wikiより）
-
-通常設定では、電源を切るときに内容保存なので、不意に電源が落ちるシステムには向かない。
 
 <!--1GiB書き込み-->
 | | Read MB/s | Write MB/s |
@@ -112,11 +112,11 @@ QILING Disk Master の日本語の翻訳が酷い。
 * 2022-11-16:  [ImDisk ドライバ 本家](https://ltr-data.se/opencode.html#ImDisk)の最終版 (名称 ImDisk Virtual Disk Driver)
 * 2025-02-06 : ImDisk Toolkit 更新（最終版ぽい）
 * 2025-02-12 : [AIM Toolkit](https://sourceforge.net/projects/imdisk-toolkit/) 登場 (tmcdos/ramdiskが不要になったかと)
-* 2025-03-02 : [ImDisk ドライバ 派生改善版](https://github.com/DavidXanatos/ImDisk) Win 11 24H2に互換（AIMよりこれがいいか？）[Sandboxie](https://github.com/sandboxie-plus/Sandboxie)の開発者がそのソフト内でImDiskを組み込んでいるので、そのまま開発してくれそうだな。
+* 2025-03-02 : [ImDisk ドライバ 派生版](https://github.com/DavidXanatos/ImDisk) Win 11 24H2に互換（AIMよりこれがいいか？）[Sandboxie](https://github.com/sandboxie-plus/Sandboxie)の開発者がそのソフト内でImDiskを組み込んでいるので、そのまま開発してくれそうだな。
 
 ## AIM Toolkit
 
-実際の使用量に応じて、指定サイズ以下ならメモリ使用量を減少させることができる。日本語訳を提出したので（上記）、いずれ内蔵される。
+実際の使用量に応じて、指定サイズ以下ならメモリ使用量を減少させることができる。私が日本語訳を提出し内蔵された。
 
 ImDisk Toolkitの後継で不具合を減らすためにAIMに変更されている（Arsenal Image Mounter）。とのことだが、[マルチスレッドに不向きのためかImDiskより速度が落ちる](https://otogeworks.com/blog/creation-ramdisk-using-aim-toolkit/)とのことで、確かにめちゃ遅くてSSD並み。[AWEをオンにするとシーケンシャルは上がり、ランダムが下がる](https://ysa256.blogspot.com/2025/05/imdisk-toolkitami-toolkit.html)ので、オンにしないほうがいい。
 
