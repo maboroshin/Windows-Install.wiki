@@ -106,6 +106,8 @@ Microsoft Storeアプリからインストールすると自動更新してく�
 ### Wingetでインストール
 ターミナル Powershell (管理者) で以下をコピペし実行（IDぽい文字列のが、Storeからのダウンロード）
 
+初回に、文字化けして Y と Ｎ が出るので、Ｙesを選択。
+
 Twinkle Tray
 ```
 winget install 9PLJWWSV01LK
