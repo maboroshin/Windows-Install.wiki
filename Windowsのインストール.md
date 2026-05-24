@@ -6,34 +6,35 @@
 - ソフトウェアのインストール → ポータブル化（主にポータブルアプリで探す）
 - Windows設定 / Edge設定
 
+## インストール前
+
+* [Windows バックアップ: インストール時に設定を復元できる](https://pc.watch.impress.co.jp/docs/topic/feature/1651862.html)
+  * [移行されないデータ](https://pc.watch.impress.co.jp/docs/topic/feature/1472193.html#c05): Win10から復元するには、IMEの辞書、壁紙、ピン留め、インストールアプリ、音楽・動画などはこの機能でバックアップされてない
+* BIOS/UEFIでAHCIがオンかを確認。オンで読み書きが高速化。たいてい大丈夫だろうが、2019年発売のDELLのノートPCでは初期値がオフのものがあった。
+* Windowsのパーティション設定の画面で、ここのバッチファイルを使い、末端に回復パーティションを置く推奨された方法をとる（ディスクを初期化フォーマットするので注意: 先に使用法を理解しよう）：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
+
 ## インストール
 
-* [Windows バックアップをしておくとインストール時に設定を復元できる](https://pc.watch.impress.co.jp/docs/topic/feature/1651862.html)
-  * [移行されないデータ](https://pc.watch.impress.co.jp/docs/topic/feature/1472193.html#c05): Win10から復元するには、IMEの辞書、壁紙、ピン留め、インストールアプリ、音楽・動画などはこの機能でバックアップされてない
-* インストール前に、最初に、BIOS/UEFIでAHCIがオンかを確認。オンで読み書きが高速化。たいてい大丈夫だろうが、2019年発売のDELLのノートPCでは初期値がオフのものがあった。
-* Windowsのパーティション設定の画面で、ここのバッチファイルを使い、最後に回復パーティションを置く推奨された方法をとる（ディスクを初期化フォーマットするので注意: 先に使用法を理解しよう）：[Windows 11/10を最適なパーティション構成でクリーンインストール](https://solomon-review.net/windows10-create-best-partition-layout/)
+USBブートしISOファイルを使いインストール<br>
+[Ventoy](https://www.ventoy.net/en/download.html) でUSBメモリをフォーマットし、好きなISOファイルを入れておく。複数のISOから選択してインストールできる。
+* ISO [Windows 11](https://www.microsoft.com/software-download/windows11) / [Windows 10](https://www.microsoft.com/software-download/windows10) ([リリースノート](https://learn.microsoft.com/windows/release-health/))
 
- ### イメージをUSBブートしインストール
-[Ventoy](https://www.ventoy.net/en/download.html) でUSBメモリをフォーマットし、好きなISOファイルを入れておく。
-* ISO [Windows 11](https://www.microsoft.com/software-download/windows11) / [Windows 10](https://www.microsoft.com/software-download/windows10) / [リリースノート](https://learn.microsoft.com/windows/release-health/)
-
-[Ventoyの起動方法は「OSをライブで起動」の1と2で説明](https://github.com/maboroshin/translation/wiki/Linux-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%BF%BB%E8%A8%B3#os%E3%82%92%E3%83%A9%E3%82%A4%E3%83%96%E3%81%A7%E8%B5%B7%E5%8B%95)
-* VentoyではISOを選択する以外に、F4: Windowsを起動、F5: 電源でUEFIを起動できる
+[Ventoyの起動方法: 「OSをライブで起動」の1と2で説明](https://github.com/maboroshin/translation/wiki/Linux-%E3%82%A2%E3%83%97%E3%83%AA%E3%81%AE%E7%BF%BB%E8%A8%B3#os%E3%82%92%E3%83%A9%E3%82%A4%E3%83%96%E3%81%A7%E8%B5%B7%E5%8B%95)
+* VentoyではISOを選択する以外に、F4: Windowsを起動、F5: 電源からUEFIを起動できる
 * Win 11 未対応のPCにインストールする設定: F5 の Temporary Control Settings (制御用の設定: この私の翻訳でVentoyに提出済みではある)
-* Bypass CPU/TPM/SecureBoot check when install Windows 11 (Windows 11インストール時にCPU/TPM/セキュアブートの検査を省略)
-  * リスクはある → [Windows 11を無理やりインストールして大丈夫？](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1659484.html)
-* Bypass online account requirement when install Windows 11 (Windows 11インストールに必要なオンラインアカウント要求を省略)
+  * Bypass CPU/TPM/SecureBoot check when install Windows 11 (Windows 11インストール時にCPU/TPM/セキュアブートの検査を省略)
+    * リスクはある → [Windows 11を無理やりインストールして大丈夫？](https://forest.watch.impress.co.jp/docs/serial/yajiuma/1659484.html)
+  * Bypass online account requirement when install Windows 11 (Windows 11インストールに必要なオンラインアカウント要求を省略)
+    * 参考: [俺はローカルアカウントで使いたいんだよ！](https://pc.watch.impress.co.jp/docs/topic/feature/2036750.html)
 
-[俺はローカルアカウントで使いたいんだよ！](https://pc.watch.impress.co.jp/docs/topic/feature/2036750.html)
-
-* バックアップと復元アプリ [Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版で無料版が終了。v8.1以降は有料化。
-  * v7まで[修正された日本語化ファイルがある](https://nakapon.hatenablog.com/entry/2021/11/19/120423)。けど、Win11用にはv8がいいかと。2021年のWin11が出た直後の[v7.3.6391](https://download.macrium.com/reflect/v7/v7.3.6391/reflect_home_setup_x64.exe)が最後で、その後2年分のバグ修正がある。
-
-インストール後にドライブをバックアップ
+## バックアップ
+バックアップと復元アプリでインストール直後の状態を保存。ドライバーのインストール直後など好きなタイミングでバックアップ！<br>
+[Macrium Reflect Free Edition v8.0.7783 64bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x64.exe) ([32bit](https://download.macrium.com/reflect/v8/v8.0.7783/reflect_setup_free_x86.exe)) この2023年12月版でこのソフトの無料版が終了しているのでこれを使用（v8.1以降は有料化）
+* v7までは[正確な日本語化ファイルがある](https://nakapon.hatenablog.com/entry/2021/11/19/120423)。けど、Win11用にはv8がいい。2021年にWin11が出た直後の[v7.3.6391](https://download.macrium.com/reflect/v7/v7.3.6391/reflect_home_setup_x64.exe)なので、v8以降の2年間のバグ修正がある。
 
 ## ドライバー
 - システムやマザーボードのドライバ（自分で検索）
-- - チップセット INF ユーティリティー
+  - チップセット INF ユーティリティー
 しかし以下はよく搭載されている
 - [インテル® ドライバー & サポート・アシスタント](https://www.intel.co.jp/content/www/jp/ja/support/detect.html) (メインPCのみでいい)
 - [Intel グラフィックスドライバー一覧](https://www.intel.co.jp/content/www/jp/ja/support/articles/000090440/graphics.html)
@@ -41,10 +42,8 @@
 - [Intel Wi-Fi ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/19351/intel-wireless-wi-fi-drivers-for-windows-10-and-windows-11.html)
 - [Intel Bluetooth ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/18649/intel-wireless-bluetooth-drivers-for-windows-10-and-windows-11.html)
 - [Realtek PCIe Ethernet](https://www.realtek.com/Download/List?cate_id=584)
-- ~~[Realtek High Definition Audio](https://www.realtek.com/Download/List?cate_id=593)~~ これは標準ドライバーのままにする
+- ~~[Realtek High Definition Audio](https://www.realtek.com/Download/List?cate_id=593)~~ これは標準ドライバーのままにしようかと
 - [Eizo Screen InStyle](https://www.eizo.co.jp/support/db/products/software/search?k=InStyle) (Eizo モニタのみ)
-
-インストール後にドライブをバックアップ
 
 ### フォルダー構成
 
@@ -52,11 +51,11 @@
 
 フォルダ構成は以下で想定。ファイル名は例で、バージョン番号は自動補完される。構文を簡単にするためフォルダ名は空白なしで作成。
 <br>☆: 手動で実行するファイル
-* Install_Chipset.js : 一番最初に実行すべき。古いバージョンでなく不明なデバイスになってる可能性がある。
+* _Install_Chipset.js : 一番最初に実行すべき。古いドライバではなく、ドライバ自体がなく不明なデバイスになってることがあるので。
 * Install_0_Network.bat : 先にネットワークにつなげたい。
-* Install_GPU_intel.bat : 表示に問題がなければ、インストールがひと段落してからでもいい。
-* Install_Assistant.bat : 最新ドライバーの更新を検出する目的。主に使うPCにのみ入っていればいい。
-* Install_Eizo.bat : Eizoのモニターを使っている場合のみ。
+* Install_GPU_intel.bat : 表示に問題がなければ、ほかのドライバーのインストールがひと段落してからでもいい。
+* Install_Assistant.bat : 最新ドライバーの更新を検出するのが目的。同じドライバを使うPCのうち1台に入っていれば検出できる。
+* Install_Eizo.bat : Eizoのモニターを使っている場合のみ。Screen InStyleというソフト。
 
 ~~~
 Driver\
@@ -83,9 +82,11 @@ Driver\
 ### Script フォルダ
 
 * _del.js : 不要なファイルとフォルダを削除。delList.txtの各行が削除対象。
-* _lnk.js : リンクを作成。送る (SendTo) に getFullPath.js を登録。
+* _lnk.js : リンクを作成。送る (SendTo) に GetFullPath.js を登録。
 * delList.txt
 * GetFullPath.js : ドロップしたファイルのフルパスをコピーする。delList.txt への登録を補助。
+
+インストール後にドライブをバックアップ
 
 ## ソフトウェア
 
@@ -100,7 +101,7 @@ Microsoft Storeアプリからインストールすると自動更新してく�
 - ほか要インストールのアプリ、各種の開発環境を含む
 - [UniGetUI](https://github.com/valinet/ExplorerPatcher/releases) ([Microsoft Store](https://apps.microsoft.com/detail/XPFFTQ032PTPHF)) (インストールアプリの管理＆バンドルとして組み合わせを保存できる)
 
-非 Microsoft Store
+非 Microsoft Store のソフトウェア
 - [RAMディスク作成](https://github.com/maboroshin/Windows-Install/wiki/Ram%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%81%AE%E4%B8%80%E8%A6%A7) Imdiskの派生版か、QILING
 
 ### Wingetでインストール
@@ -219,13 +220,14 @@ Edge を起動し初期設定
 
 お気に入りに、よく使うもの登録（FireFoxなどドラッグ＆ドロップでも可能）
 - [Wayback Machine](https://web.archive.org/)
+- [ChatGPT](https://chatgpt.com/ja-JP/)
 - [Perplexity](https://perplexity.ai/)
 - [DeepL](https://www.deepl.com/translator)
 - [AlternativeTo](https://alternativeto.net/)
 
 設定後にドライブをバックアップ
 
-## Windows XP
+## Windows XP 時代のメモ
 
 &nbsp;&nbsp;→ 「[Windows新機能](Windows新機能)」も参照
 
