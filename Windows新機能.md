@@ -21,11 +21,15 @@
 ### Copilot+ PC
 40TOPS以上の性能のNPU（ニューラルプロセッシングユニット）を搭載したCPUでは、Windowsに追加のAI機能がある。2024年6月にMicrosoftが性能基準を発表。
 - リコール: 作業履歴を検索
-- ペイント:コクリエイター(スケッチから画像生成)
+- ペイント:コクリエイター(スケッチから画像生成) / [塗り絵作成](https://pc.watch.impress.co.jp/docs/news/2079861.html)
 - ライブキャプションでのリアルタイム翻訳: 日本語から英語への一方向
 - Windows Studio エフェクト: 映像や音声エフェクト
 
 ただしSnapdragon Xは、Armアーキテクチャなので一部のソフトウェアが動作しない可能性がある。
+
+### Windows 11 Insider (プレビュー)
+- [上タスクバー可能になる/アカウント不要に](https://pc.watch.impress.co.jp/docs/news/2095245.html) (予定/現在もアカウントは設定で可能)
+   -[2026年5月から上下左右が可能に](https://pc.watch.impress.co.jp/docs/news/2109715.html)
 
 ### Windows 11 25H2
 
@@ -40,6 +44,7 @@
 * [パスワード管理ツールの統合](https://pc.watch.impress.co.jp/docs/news/2027182.html)
 * ペイント: [Image Creator](https://forest.watch.impress.co.jp/docs/news/1534944.html)(言葉から生成)、[生成消去](https://forest.watch.impress.co.jp/docs/news/1637393.html)(2024年)、[背景の削除](https://forest.watch.impress.co.jp/docs/news/1529778.html)(2023年)
 * [エクスプローラーのGit統合オプション](https://forest.watch.impress.co.jp/docs/news/2015419.html)
+* [Windows 11初回セットアップ時のOS更新がスキップ可能に](https://pc.watch.impress.co.jp/docs/news/2101893.html)
 
 ### Windows 11 24H2
 
