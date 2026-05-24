@@ -28,7 +28,7 @@
 ただしSnapdragon Xは、Armアーキテクチャなので一部のソフトウェアが動作しない可能性がある。
 
 ### Windows 11 Insider (プレビュー)
-- [上タスクバー可能になる/アカウント不要に](https://pc.watch.impress.co.jp/docs/news/2095245.html) (予定/現在もアカウントは設定で可能)
+- [上タスクバー可能になる/アカウント不要に](https://pc.watch.impress.co.jp/docs/news/2095245.html) (従来からアカウントは設定で可能)
    -[2026年5月から上下左右が可能に](https://pc.watch.impress.co.jp/docs/news/2109715.html)
 
 ### Windows 11 25H2
