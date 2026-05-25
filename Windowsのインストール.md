@@ -39,10 +39,11 @@ USBブートしISOファイルを使いインストール<br>
 - [インテル® ドライバー & サポート・アシスタント](https://www.intel.co.jp/content/www/jp/ja/support/detect.html) (PCによりメインPCのみでもいいかも)
 - [Intel グラフィックスドライバー一覧](https://www.intel.co.jp/content/www/jp/ja/support/articles/000090440/graphics.html)
   - [CPU/SoC世代とGPU](CPU.SoC世代とGPU)
-  - 2020年以降のシステム: [インテル® 第 11 世代〜第 14 世代プロセッサー・グラフィックス](https://www.intel.co.jp/content/www/jp/ja/download/864990/intel-11th-14th-gen-processor-graphics-windows.html)
-  - 2016年以降のシステム: [インテル®の第 7 世代から第 10 世代プロセッサー・グラフィックス](https://www.intel.co.jp/content/www/jp/ja/download/776137/intel-7th-10th-gen-processor-graphics-windows.html)
-- [Intel Wi-Fi ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/19351/intel-wireless-wi-fi-drivers-for-windows-10-and-windows-11.html)
-- [Intel Bluetooth ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/18649/intel-wireless-bluetooth-drivers-for-windows-10-and-windows-11.html)
+  - 2020年以降のシステム: [インテル® 第 11 世代〜第 14 世代プロセッサー・グラフィックス](https://www.intel.co.jp/content/www/jp/ja/download/864990/)
+  - 2016年以降のシステム: [インテル®の第 7 世代から第 10 世代プロセッサー・グラフィックス](https://www.intel.co.jp/content/www/jp/ja/download/776137/)
+- [Intel Wi-Fi ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/19351/)
+- [Intel Bluetooth ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/18649/)
+  - Wi-Fi/Bluetooth共に、追記にAX200と、その次の行にAC3165のドライバがあるので必要ならこれも用意します。
 - [Realtek PCIe Ethernet](https://www.realtek.com/Download/List?cate_id=584)
   - 上のほうにある Win10/Win11 Auto Installation Program を使う。Windowsのよりバグが減ってる。
 - ~~[Realtek High Definition Audio](https://www.realtek.com/Download/List?cate_id=593)~~
