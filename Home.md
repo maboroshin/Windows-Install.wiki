@@ -1,6 +1,7 @@
 **Windowsのインストール**に関する情報を集めたい。
 
 * [Windowsのインストール](Windowsのインストール)
+  * [CPU/SoC世代とGPU](CPU/SoC世代とGPU)
 * [Ramディスクの一覧](Ramディスクの一覧)
 * [最適化](最適化)
 
