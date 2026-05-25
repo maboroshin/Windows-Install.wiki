@@ -1,3 +1,5 @@
+世代により、どのグラフィックドライバーが対応するか分析。最近のはまとまってるので把握が楽だ。
+
 - [インテル® グラフィックス用のドライバー一覧](https://www.intel.co.jp/content/www/jp/ja/support/articles/000090440/graphics.html) (Intel)
   - 2020年以降のシステム: [インテル® 第 11 世代〜第 14 世代プロセッサー・グラフィックス - Windows](https://www.intel.co.jp/content/www/jp/ja/download/864990/intel-11th-14th-gen-processor-graphics-windows.html)
     - ※Arc、Arcプロ用もある
