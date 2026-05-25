@@ -34,5 +34,6 @@
 | Apollo Lake<br>(LIVA Z) | 2016 | HD Graphics 500/505 | Gen9 LP | DCH<br>第7〜10世代統合 |
 | Gemini Lake<br>(LIVA Z2) | 2017 | UHD 600 / 605 | Gen9 LP | DCH |
 | Gemini Lake Refresh | 2019 | UHD 600 / 605 | Gen9 LP | DCH |
-| Jasper Lake | 2021 | UHD Graphics | Gen11 LP | DCH |
+| Jasper Lake<br>(LIVA Z3) | 2021 | UHD Graphics | Gen11 LP | DCH |
 | Alder Lake-N（N100/N200） | 2023 | UHD Graphics | Gen12.2 | DCH<br>第11〜14世代統合 |
+| Twin Lake<br>(LIVA Z4) | 2025 | Intel Graphics | |
