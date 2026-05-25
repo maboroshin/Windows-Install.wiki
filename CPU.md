@@ -16,7 +16,7 @@
 | 7世代 Kaby Lake | 2016 | HD/UHD 610 / 620 / 630 | Gen9.5 | DCH<br>第7〜10世代統合 |
 | 8世代 Kaby Lake-R<br>Coffee Lake<br>Whiskey Lake | 2017 | UHD 620 / 630 | Gen9.5 | DCH |
 | 9世代 Coffee Lake-R | 2018 | UHD 630 | Gen9.5 | DCH |
-| 10世代 Comet Lake<br>Amber Lake<br>Ice Lake | 2019 | UHD / Iris Plus | Gen9.5 / Gen11 | DCH |
+| 10世代 Comet Lake<br>Amber Lake<br>Ice Lake<br>(LIVA Z3 Plus) | 2019 | UHD / Iris Plus | Gen9.5 / Gen11 | DCH |
 | 11世代 Tiger Lake | 2020 | Iris Xe | Gen12 | DCH<br>第11〜14世代統合 |
 | 12世代 Alder Lake | 2021 | UHD / Iris Xe | Gen12.2 | DCH |
 | 13世代 Raptor Lake | 2022 | UHD / Iris Xe | Gen12.2 | DCH |
