@@ -40,7 +40,7 @@ USBブートしISOファイルを使いインストール<br>
 
 以下はよく搭載されている
 - [Intel グラフィックスドライバー一覧](https://www.intel.co.jp/content/www/jp/ja/support/articles/000090440/graphics.html)
-  - [CPU/SoC世代とGPU](CPU.SoC世代とGPU)
+  - [CPU/SoC世代とGPU](CPU.SoC世代とGPU) : Intelのパソコンならどれを使えばいいかの表
   - 2020年以降のシステム: [インテル® 第 11 世代〜第 14 世代プロセッサー・グラフィックス](https://www.intel.co.jp/content/www/jp/ja/download/864990/)
   - 2016年以降のシステム: [インテル®の第 7 世代から第 10 世代プロセッサー・グラフィックス](https://www.intel.co.jp/content/www/jp/ja/download/776137/)
 - [Intel Wi-Fi ドライバー](https://www.intel.co.jp/content/www/jp/ja/download/19351/)
