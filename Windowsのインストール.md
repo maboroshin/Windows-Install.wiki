@@ -33,11 +33,11 @@ USBブートしISOファイルを使いインストール<br>
 * v7までは[正確な日本語化ファイルがある](https://nakapon.hatenablog.com/entry/2021/11/19/120423)。けど、Win11用にはv8がいい。2021年にWin11が出た直後の[v7.3.6391](https://download.macrium.com/reflect/v7/v7.3.6391/reflect_home_setup_x64.exe)なので、v8以降の2年間のバグ修正がある。
 
 ## ドライバー
+- [インテル® ドライバー & サポート・アシスタント](https://www.intel.co.jp/content/www/jp/ja/support/detect.html)
+  - 必要なドライバーがかぶっていれば、それらのうちメインPCのみでいい
 - システムやマザーボードのドライバ（自分で検索）
   - チップセット INF ユーティリティー
 しかし以下はよく搭載されている
-- [インテル® ドライバー & サポート・アシスタント](https://www.intel.co.jp/content/www/jp/ja/support/detect.html)
-  - 必要なドライバーがかぶっていれば、それらのうちメインPCのみでいい
 - [Intel グラフィックスドライバー一覧](https://www.intel.co.jp/content/www/jp/ja/support/articles/000090440/graphics.html)
   - [CPU/SoC世代とGPU](CPU.SoC世代とGPU)
   - 2020年以降のシステム: [インテル® 第 11 世代〜第 14 世代プロセッサー・グラフィックス](https://www.intel.co.jp/content/www/jp/ja/download/864990/)
