@@ -36,8 +36,9 @@ USBブートしISOファイルを使いインストール<br>
 - [インテル® ドライバー & サポート・アシスタント](https://www.intel.co.jp/content/www/jp/ja/support/detect.html)
   - 必要なドライバーがかぶっていれば、それらのうちメインPCのみでいい
 - システムやマザーボードのドライバ（自分で検索）
-  - チップセット INF ユーティリティー
-しかし以下はよく搭載されている
+  - Intel チップセット INF ユーティリティー
+
+以下はよく搭載されている
 - [Intel グラフィックスドライバー一覧](https://www.intel.co.jp/content/www/jp/ja/support/articles/000090440/graphics.html)
   - [CPU/SoC世代とGPU](CPU.SoC世代とGPU)
   - 2020年以降のシステム: [インテル® 第 11 世代〜第 14 世代プロセッサー・グラフィックス](https://www.intel.co.jp/content/www/jp/ja/download/864990/)
