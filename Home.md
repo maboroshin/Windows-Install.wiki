@@ -26,5 +26,8 @@ PC
 ## AI
 
 捏造が多いのですぐに検証できたほうがいい
-* [Perplexity](https://perplexity.ai) : 検証しやすい。
-* Gemini : × 出典を検証できない。古いiOS15でも唯一Safariから利用できる。（しかしiOS15ではXアプリからGrokが最良）
+* [Perplexity](https://perplexity.ai) : 検証しやすい。（Web版はログイン不要）
+* [ChatGPT](https://chatgpt.com/)（iOS15のSafariでも利用可）
+* [Gemini](https://gemini.google.com/) : × 出典を検証できないしハルシネーションもしやすい。（iOS15のSafariでも利用可）
+
+* Grok (iOS15ではWeb版は動かないが、そのXアプリから利用できる。しかし最近は表示がバグる)
