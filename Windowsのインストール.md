@@ -192,7 +192,7 @@ Edge を起動し初期設定
 
 お気に入りに、よく使うもの登録（FireFoxなどドラッグ＆ドロップでも可能）
 - [Wayback Machine](https://web.archive.org/)
-- [ChatGPT](https://chatgpt.com/ja-JP/)
+- [ChatGPT](https://chatgpt.com/)
 - [Perplexity](https://perplexity.ai/)
 - [DeepL](https://www.deepl.com/translator)
 - [AlternativeTo](https://alternativeto.net/)
