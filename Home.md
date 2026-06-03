@@ -27,7 +27,7 @@ PC
 
 捏造が多いのですぐに検証できたほうがいい
 * [Perplexity](https://perplexity.ai) : 出典を確認したい時（Web版はログイン不要）
-* [ChatGPT](https://chatgpt.com/) : 標準AI（iOS15のSafariでも利用可/× しかし重い）
+* [ChatGPT](https://chatgpt.com/) : 標準AI（iOS15のSafariでも利用可/× しかし重すぎる）
 * [Gemini](https://gemini.google.com/) : × 出典を検証できないしハルシネーションもしやすい（iOS15のSafariでも利用可）
 
-* [Grok](https://grok.com/) (すぐに要ログイン: iOS15ではWeb版は動かないが、そのXアプリから利用できる。× しかし2026年から表示がバグる)
+* [Grok](https://grok.com/) (すぐにログインしないと使用不能になる: iOS15ではWeb版は動かないが、そのXアプリから利用できる。AIアプリとしては唯一。× しかし2026年から表示がバグる)
