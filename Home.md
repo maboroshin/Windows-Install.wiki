@@ -25,9 +25,22 @@ PC
 
 ## AI
 
-捏造が多いのですぐに検証できたほうがいい
-* [Perplexity](https://perplexity.ai) : 出典を確認したい時（Web版はログイン不要）
-* [ChatGPT](https://chatgpt.com/) : 標準AI（iOS15のSafariでも利用可/× しかし重すぎる）
-* [Gemini](https://gemini.google.com/) : × 出典を検証できないしハルシネーションもしやすい（iOS15のSafariでも利用可）
+捏造が多いのですぐ検証できたほうがいい。（2026年半ばの感想）
+* [ChatGPT](https://chatgpt.com/) (GPT): 標準AIとしてよい/捏造しにくい
+* [Perplexity](https://perplexity.ai): 特に出典を確認したい時（ログインしないとすぐに使用上限/iPhone Safariではログイン不要）
+* [Gemini](https://gemini.google.com/): × 出典を検証しにくい/捏造しやすい/Google検索から移動しやすい
+* [Grok](https://grok.com/): 2025年は一番捏造しにくかった印象 (ログインしないとすぐに使用上限)
 
-* [Grok](https://grok.com/) (すぐにログインしないと使用不能になる: iOS15ではWeb版は動かないが、そのXアプリから利用できる。AIアプリとしては唯一。× しかし2026年から表示がバグる)
+#### iOS 15
+
+| AI | iOS 15 WEB | iOS 15 アプリ | |
+| ---- | :--: | :--: | ---: |
+| [Perplexity](https://perplexity.ai)       |× | × | |
+| [ChatGPT](https://chatgpt.com/)           |　 △ 重| × | |
+| [Gemini](https://gemini.google.com/)      |○ | × | |
+| [Grok](https://grok.com/)                 |× | △ | |
+| [Copilot](https://copilot.microsoft.com/)  |○ | | |
+|                                           | | | |
+| [DuckDuckGo](https://duckduckgo.com/#chat) |○ |○ |GPT, Claude |
+
+※ GrokはXアプリから利用できるが、2026年から表示がバグる。
