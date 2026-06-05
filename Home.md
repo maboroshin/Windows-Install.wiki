@@ -25,13 +25,15 @@ PC
 
 ## AI
 
-捏造が多いのですぐ検証できたほうがいい。（2026年半ばの感想）
-* [ChatGPT](https://chatgpt.com/) (GPT): 標準AIとしてよい/捏造しにくい
+捏造はけっこう多いのですぐ検証できたほうがいい。（2026年半ばの感想）
+* [ChatGPT](https://chatgpt.com/) (GPT): 標準AIとしてよい/やや捏造しにくくなってきた
 * [Perplexity](https://perplexity.ai): 特に出典を確認したい時（ログインしないとすぐに使用上限/iPhone Safariではログイン不要）
 * [Gemini](https://gemini.google.com/): × 出典を検証しにくい/捏造しやすい/Google検索から移動しやすい
 * [Grok](https://grok.com/): 2025年は一番捏造しにくかった印象 (ログインしないとすぐに使用上限)
 
 #### iOS 15
+
+iPhone SE 第一世代の小型さ (113g) がよくて。サブ携帯にしてるので。
 
 | AI | iOS 15 WEB | iOS 15 アプリ | |
 | ---- | :--: | :--: | ---: |
