@@ -7,7 +7,7 @@
 <!--### Windows 12
 -->
 
-※覚書: EdgeがないのWin XP/Vistaまで。もう切っていいかと。
+※覚書: EdgeがないのはWin XP/Vistaまで。Win7/8.1もシェアない。もう切っていいかと。
 
 ## Windows 11
 
@@ -155,7 +155,7 @@
 
 ## Windows 8
 
-2012年10月26日 - 2023年1月サポート終了 (Edge世代)
+2012年10月26日 - 2023年1月サポート終了 ([Edge 109まで](https://forest.watch.impress.co.jp/docs/news/1462785.html) / FireFox ESR 115まで:機能更新は2023年)
 <br>以前のXPの2014年4月のサポート終了から、1年ちょいの2015年7月には、Windows7/8からWindows 10へ無償アップグレードできた。
 <br>注意: OneDriveは、[サポート切れOSの同期を終了](https://forest.watch.impress.co.jp/docs/news/1364361.html)していた
 
@@ -169,13 +169,14 @@
 * ☆**USB3.0対応** (高速)
 
 ### Windows 7
-2009年10月22日 - 2020年1月サポート終了 (Edge世代: 上記 KB4567409)
+2009年10月22日 - 2020年1月サポート終了 (Edge 109まで: 上記 KB4567409 / FireFox ESR 115まで)
 * フォント Meiryo UI (MS UI Gothic に近い・大部分はメイリオが使用されている)
 * VHDをマウント
 
 ### Windows Vista
 
-2007年1月30日 - 2017年4月サポート終了 (IE9まで)
+2007年1月30日 - 2017年4月サポート終了 (IE9まで/Firefox ESR 52.9.0 2018年まで)
+└ [Supermium](https://github.com/win32ss/supermium) / [r3dfox](https://github.com/Eclipse-Community/r3dfox) が動く
 <br>なんか動作がもっさりしてた
 * 新しいUI: Aero
 * ☆コントロールパネルからの Windows Update
@@ -186,7 +187,7 @@
 
 ## Windows XP
 
-[2001年10月25日リリース](https://pc.watch.impress.co.jp/docs/article/20011025/xp2.htm) - [2014年4月9日サポート終了](https://pc.watch.impress.co.jp/docs/news/643545.html) (IE8まで/FireFox ESR 2018年まで)
+[2001年10月25日リリース](https://pc.watch.impress.co.jp/docs/article/20011025/xp2.htm) - [2014年4月9日サポート終了](https://pc.watch.impress.co.jp/docs/news/643545.html) (IE8まで/Firefox ESR 52.9.0 2018年まで)
 * 新しいUI: Luna
 * ☆**ClearType**フォントで、液晶画面での視認性向上
   * ☆フォント **メイリオ** 2008年 (Vistaに標準搭載)
